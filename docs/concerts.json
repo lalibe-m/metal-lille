@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T13:28:57.866Z",
+  "updatedAt": "2026-11-30T15:33:59.642Z",
   "sources": [
     {
       "id": "concerts-metal",
@@ -18,19 +18,19 @@
       "id": "aeronef",
       "label": "L'Aéronef",
       "ok": true,
-      "count": 680
+      "count": 672
     },
     {
       "id": "grand-mix",
       "label": "Le Grand Mix",
       "ok": true,
-      "count": 508
+      "count": 486
     },
     {
       "id": "cave-aux-poetes",
       "label": "La Cave aux Poètes",
       "ok": true,
-      "count": 7
+      "count": 6
     },
     {
       "id": "metaphone",
@@ -42,7 +42,7 @@
       "id": "ancienne-belgique",
       "label": "Ancienne Belgique",
       "ok": true,
-      "count": 214
+      "count": 215
     },
     {
       "id": "magasin-4",
@@ -66,7 +66,7 @@
       "id": "wilde-westen",
       "label": "Wilde Westen (De Kreun)",
       "ok": true,
-      "count": 59
+      "count": 58
     },
     {
       "id": "kinky-star",
@@ -78,7 +78,7 @@
       "id": "rockerill",
       "label": "Rockerill",
       "ok": true,
-      "count": 6
+      "count": 5
     }
   ],
   "events": [
@@ -332,7 +332,8 @@
       "time": "21:00",
       "artist": "Dad Magic",
       "support": [
-        "Lain Fallow"
+        "Lain Fallow",
+        "Carroser"
       ],
       "venue": "Kinky Star",
       "city": "Gent",
@@ -341,8 +342,8 @@
       "family": "Heavy / Thrash",
       "price": "Gratuit",
       "status": "onsale",
-      "ticketUrl": "https://www.kinkystar.com/nl/events/2026-12-18-kinky-kapot-kristmas-dad-magic-be-lain-fallow-be-",
-      "sourceUrl": "https://www.kinkystar.com/nl/events/2026-12-18-kinky-kapot-kristmas-dad-magic-be-lain-fallow-be-",
+      "ticketUrl": "https://www.kinkystar.com/nl/events/2026-12-18-kinky-kapot-kristmas-dad-magic-be-lain-fallow-be-carroser-be",
+      "sourceUrl": "https://www.kinkystar.com/nl/events/2026-12-18-kinky-kapot-kristmas-dad-magic-be-lain-fallow-be-carroser-be",
       "sources": [
         "kinky-star"
       ]
@@ -358,7 +359,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Rave / Hip Hop / Metal / Rock",
+      "genre": "Hip Hop / Metal / Rave / Rock",
       "family": "Heavy / Thrash",
       "price": "Gratuit",
       "status": "onsale",
@@ -482,7 +483,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Classical / Downtempo / Ambient / Folk / Industrial / Pop / Psychedelic / World / Gentse Feesten / JonGeduld / Plan.K / Rave / Comedy / Hip Hop / Jazz / Wave / Reggae / Hardcore / Metal / Blues / Rock / Electronic / Experimental / Punk",
+      "genre": "Blues / Classical / Downtempo / Ambient / Electronic / Experimental / Folk / Hardcore / Hip Hop / Industrial / Jazz / Metal / Pop / Psychedelic / Punk / Rave / Reggae / Rock / Wave / World / Comedy / Gentse Feesten / JonGeduld / Plan.K",
       "family": "Core / Hardcore",
       "price": "Gratuit",
       "status": "onsale",
@@ -584,7 +585,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Metal / Rock / Electronic / Experimental / Punk",
+      "genre": "Electronic / Experimental / Metal / Punk / Rock",
       "family": "Heavy / Thrash",
       "price": "Gratuit",
       "status": "onsale",
@@ -627,7 +628,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Metal / Rock / Experimental",
+      "genre": "Experimental / Metal / Rock",
       "family": "Heavy / Thrash",
       "price": "Gratuit",
       "status": "onsale",
@@ -709,7 +710,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Wave / Experimental",
+      "genre": "Experimental / Wave",
       "family": "Core / Hardcore",
       "price": "Gratuit",
       "status": "onsale",
@@ -1478,6 +1479,25 @@
       "status": "soldout",
       "ticketUrl": "https://www.abconcerts.be/fr/agenda/amenra/a10Qw00000Hx5zhIAB",
       "sourceUrl": "https://www.abconcerts.be/fr/agenda/amenra/a10Qw00000Hx5zhIAB",
+      "sources": [
+        "ancienne-belgique"
+      ]
+    },
+    {
+      "id": "2027-11-02-ancienne-belgique-amenra",
+      "date": "2027-11-02",
+      "time": "19:00",
+      "artist": "Amenra",
+      "support": [],
+      "venue": "Ancienne Belgique",
+      "city": "Bruxelles",
+      "country": "BE",
+      "genre": "Sludge metal",
+      "family": "Doom / Stoner",
+      "price": null,
+      "status": "onsale",
+      "ticketUrl": "https://www.abconcerts.be/fr/agenda/amenra/a10Qw00000Hx5ziIAB",
+      "sourceUrl": "https://www.abconcerts.be/fr/agenda/amenra/a10Qw00000Hx5ziIAB",
       "sources": [
         "ancienne-belgique"
       ]

@@ -2228,7 +2228,7 @@
   "name": "DRESSED LIKE BOYS + FLORA HIBBERD",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-10-31"
+  "checkedAt": "2026-11-30"
  },
  "dummy": {
   "name": "Dummy",
@@ -3484,6 +3484,12 @@
    }
   ],
   "checkedAt": "2026-10-26"
+ },
+ "hen cabaret degenre": {
+  "name": "HEN – Cabaret dégenré",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-11-30"
  },
  "hendrik lasure": {
   "name": "Hendrik Lasure",
@@ -5402,6 +5408,12 @@
   "id": "b9d4c721-9b6f-41dc-9edb-aca2f55a2adc",
   "tags": [],
   "checkedAt": "2026-10-26"
+ },
+ "lumi": {
+  "name": "Lumï",
+  "id": "70d14682-db26-42ba-a115-a024716cf255",
+  "tags": [],
+  "checkedAt": "2026-11-30"
  },
  "lushe": {
   "name": "Lushe",
@@ -7528,13 +7540,13 @@
   "name": "Resonate curated by NiXiE - DAY 1 in AB",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-10-31"
+  "checkedAt": "2026-11-30"
  },
  "resonate curated by nixie day 2 in pilar": {
   "name": "Resonate curated by NiXiE - DAY 2 in Pilar",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-10-31"
+  "checkedAt": "2026-11-30"
  },
  "revnoir": {
   "name": "Revnoir",
@@ -8364,6 +8376,12 @@
    }
   ],
   "checkedAt": "2026-11-13"
+ },
+ "sub rosa label night": {
+  "name": "Sub Rosa Label Night",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-11-30"
  },
  "sulaf": {
   "name": "Sulaf",
