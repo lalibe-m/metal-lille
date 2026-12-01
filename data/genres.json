@@ -137,6 +137,37 @@
   "tags": [],
   "checkedAt": "2026-11-25"
  },
+ "acid mothers temple": {
+  "name": "Acid Mothers Temple",
+  "id": "41984dda-1f0e-436d-88d1-decb8d787122",
+  "tags": [
+   {
+    "name": "psychedelic rock",
+    "count": 3
+   },
+   {
+    "name": "space rock",
+    "count": 2
+   },
+   {
+    "name": "noise rock",
+    "count": 2
+   },
+   {
+    "name": "drone",
+    "count": 1
+   },
+   {
+    "name": "acid rock",
+    "count": 1
+   },
+   {
+    "name": "heavy psych",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-01"
+ },
  "adam la nuit": {
   "name": "Adam La Nuit",
   "id": "ccbe92cf-11fc-4b1a-8175-6e92cc5a4f5a",
@@ -1532,6 +1563,21 @@
   "tags": [],
   "checkedAt": "2026-11-02"
  },
+ "clara yse": {
+  "name": "Clara Ysé.",
+  "id": "6618e6c4-f667-4030-b7a3-f587db525818",
+  "tags": [
+   {
+    "name": "singer-songwriter",
+    "count": 1
+   },
+   {
+    "name": "female vocals",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-01"
+ },
  "clinton fearon chante the gladiators": {
   "name": "Clinton Fearon chante The Gladiators",
   "id": null,
@@ -1954,6 +2000,12 @@
   "tags": [],
   "checkedAt": "2026-11-17"
  },
+ "diana burkot pussy riot": {
+  "name": "Diana Burkot (Pussy Riot)",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-01"
+ },
  "die arzte": {
   "name": "Die Ärzte",
   "id": "f2fb0ff0-5679-42ec-a55c-15109ce6e320",
@@ -2153,6 +2205,25 @@
   "tags": [],
   "checkedAt": "2026-11-12"
  },
+ "dj dave": {
+  "name": "DJ_Dave",
+  "id": "c9d7470f-721f-4ade-9ef9-538993da0d91",
+  "tags": [
+   {
+    "name": "electronic",
+    "count": 1
+   },
+   {
+    "name": "algorave",
+    "count": 1
+   },
+   {
+    "name": "hyperpop",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-01"
+ },
  "django": {
   "name": "Django",
   "id": "30af2286-6617-4029-b623-345eae2fc801",
@@ -2304,6 +2375,12 @@
   "tags": [],
   "checkedAt": "2026-11-10"
  },
+ "edgar andre": {
+  "name": "Edgar André",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-01"
+ },
  "edouard van praet": {
   "name": "Edouard van Praet",
   "id": "63573255-3505-4ca8-9e1a-3da6d266585e",
@@ -2363,6 +2440,17 @@
    }
   ],
   "checkedAt": "2026-10-26"
+ },
+ "elia rose": {
+  "name": "Elia Rose",
+  "id": "334e6b6d-1e7b-4f48-85c1-6a1f100c1047",
+  "tags": [
+   {
+    "name": "pop",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-01"
  },
  "elke everaert poezie voorstelling": {
   "name": "Elke Everaert Poëzie Voorstelling",
@@ -4146,6 +4234,12 @@
   ],
   "checkedAt": "2026-11-25"
  },
+ "jakomo": {
+  "name": "JAKOMO",
+  "id": "689a0767-09e7-46eb-ab03-f16b1cb7e285",
+  "tags": [],
+  "checkedAt": "2026-12-01"
+ },
  "james marriott": {
   "name": "James Marriott",
   "id": "afe148c6-63ed-43c7-9db1-36fb7c87a44f",
@@ -4666,6 +4760,12 @@
    }
   ],
   "checkedAt": "2026-10-26"
+ },
+ "karel naessens finn loxbo": {
+  "name": "Karel Naessens & Finn Loxbo",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-01"
  },
  "karnivool": {
   "name": "Karnivool",
@@ -5274,6 +5374,12 @@
   "tags": [],
   "checkedAt": "2026-11-13"
  },
+ "linlin live guest": {
+  "name": "LINLIN (live) + Guest",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-01"
+ },
  "listening session divee presents little miss lost": {
   "name": "Listening Session: Divee presents 'Little Miss Lost'",
   "id": null,
@@ -5353,6 +5459,45 @@
    }
   ],
   "checkedAt": "2026-11-20"
+ },
+ "lola young": {
+  "name": "Lola Young",
+  "id": "43b896c5-5652-4b04-bde1-2e4224bc99b3",
+  "tags": [
+   {
+    "name": "pop",
+    "count": 3
+   },
+   {
+    "name": "pop rock",
+    "count": 2
+   },
+   {
+    "name": "neo soul",
+    "count": 2
+   },
+   {
+    "name": "alternative pop",
+    "count": 2
+   },
+   {
+    "name": "indie rock",
+    "count": 1
+   },
+   {
+    "name": "soul",
+    "count": 1
+   },
+   {
+    "name": "indie pop",
+    "count": 1
+   },
+   {
+    "name": "r&b",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-01"
  },
  "lonnie holley w nelson patton indre jurgeleviciute": {
   "name": "Lonnie Holley w/ Nelson Patton & Indré Jurgeleviciute",
@@ -7087,6 +7232,12 @@
    }
   ],
   "checkedAt": "2026-10-26"
+ },
+ "plastik plastik": {
+  "name": "plastik/plastik",
+  "id": "b43530b6-bd96-4bc0-9bc2-c1e6a8e38483",
+  "tags": [],
+  "checkedAt": "2026-12-01"
  },
  "poison ruin": {
   "name": "Poison Ruïn",
@@ -8851,6 +9002,27 @@
   "tags": [],
   "checkedAt": "2026-11-17"
  },
+ "the brian jonestown massacre": {
+  "name": "The Brian Jonestown Massacre",
+  "id": "381e8434-109a-439c-8acc-5d328359f2e0",
+  "tags": [
+   {
+    "name": "neo-psychedelia",
+    "count": 2
+   },
+   {
+    "name": "psychedelic rock",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-01"
+ },
+ "the brian jonestown massacre errorr": {
+  "name": "THE BRIAN JONESTOWN MASSACRE + ERRORR",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-01"
+ },
  "the bronx mariachi el bronx": {
   "name": "The Bronx / Mariachi El Bronx",
   "id": null,
@@ -9116,7 +9288,7 @@
   "name": "The Meffs",
   "id": "b10161d0-ced0-439f-a12b-579a8a7401be",
   "tags": [],
-  "checkedAt": "2026-11-01"
+  "checkedAt": "2026-12-01"
  },
  "the meltdown": {
   "name": "The Meltdown",
