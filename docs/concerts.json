@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:43:37.800Z",
+  "updatedAt": "2026-12-03T03:54:15.362Z",
   "sources": [
     {
       "id": "concerts-metal",
@@ -18,13 +18,13 @@
       "id": "aeronef",
       "label": "L'Aéronef",
       "ok": true,
-      "count": 693
+      "count": 688
     },
     {
       "id": "grand-mix",
       "label": "Le Grand Mix",
       "ok": true,
-      "count": 497
+      "count": 508
     },
     {
       "id": "cave-aux-poetes",
@@ -42,19 +42,19 @@
       "id": "ancienne-belgique",
       "label": "Ancienne Belgique",
       "ok": true,
-      "count": 213
+      "count": 212
     },
     {
       "id": "magasin-4",
       "label": "Magasin 4",
       "ok": true,
-      "count": 13
+      "count": 14
     },
     {
       "id": "botanique",
       "label": "Botanique",
       "ok": true,
-      "count": 49
+      "count": 48
     },
     {
       "id": "vk-concerts",
@@ -72,7 +72,7 @@
       "id": "kinky-star",
       "label": "Kinky Star",
       "ok": true,
-      "count": 31
+      "count": 30
     },
     {
       "id": "rockerill",
@@ -104,6 +104,27 @@
       ]
     },
     {
+      "id": "2026-12-05-botanique-kadavar",
+      "date": "2026-12-05",
+      "time": "18:30",
+      "artist": "Kadavar",
+      "support": [
+        "Scott Hepple and The Sun Band"
+      ],
+      "venue": "Botanique",
+      "city": "Bruxelles",
+      "country": "BE",
+      "genre": "Rock",
+      "family": "Doom / Stoner",
+      "price": "28.5 €",
+      "status": "onsale",
+      "ticketUrl": "https://botanique.be/fr/concert/kadavar-scott-hepple-and-sun-band-2026",
+      "sourceUrl": "https://botanique.be/fr/concert/kadavar-scott-hepple-and-sun-band-2026",
+      "sources": [
+        "botanique"
+      ]
+    },
+    {
       "id": "2026-12-05-aeronef-slift",
       "date": "2026-12-05",
       "time": "20:00",
@@ -121,27 +142,6 @@
       "sources": [
         "aeronef",
         "concerts-metal"
-      ]
-    },
-    {
-      "id": "2026-12-05-botanique-kadavar",
-      "date": "2026-12-05",
-      "time": null,
-      "artist": "Kadavar",
-      "support": [
-        "Scott Hepple and The Sun Band"
-      ],
-      "venue": "Botanique",
-      "city": "Bruxelles",
-      "country": "BE",
-      "genre": "Stoner rock",
-      "family": "Doom / Stoner",
-      "price": null,
-      "status": "onsale",
-      "ticketUrl": "https://botanique.be/fr/concert/kadavar-scott-hepple-and-sun-band-2026",
-      "sourceUrl": "https://botanique.be/fr/concert/kadavar-scott-hepple-and-sun-band-2026",
-      "sources": [
-        "botanique"
       ]
     },
     {
@@ -246,7 +246,7 @@
     {
       "id": "2026-12-13-ancienne-belgique-accept",
       "date": "2026-12-13",
-      "time": "19:00",
+      "time": "18:00",
       "artist": "Accept",
       "support": [],
       "venue": "Ancienne Belgique",
@@ -338,7 +338,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Rock / Metal",
+      "genre": "Metal / Rock",
       "family": "Heavy / Thrash",
       "price": "Gratuit",
       "status": "onsale",
@@ -359,7 +359,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Rock / Rave / Hip Hop / Metal",
+      "genre": "Rave / Hip Hop / Metal / Rock",
       "family": "Heavy / Thrash",
       "price": "Gratuit",
       "status": "onsale",
@@ -483,7 +483,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Electronic / Experimental / Wave / Punk / Rock / Classical / Downtempo / Ambient / Folk / Industrial / Pop / Psychedelic / World / Gentse Feesten / JonGeduld / Plan.K / Rave / Comedy / Hip Hop / Jazz / Reggae / Hardcore / Metal / Blues",
+      "genre": "Classical / Downtempo / Ambient / Folk / Industrial / Pop / Psychedelic / World / Gentse Feesten / JonGeduld / Plan.K / Rave / Comedy / Hip Hop / Jazz / Reggae / Hardcore / Metal / Blues / Rock / Electronic / Experimental / Punk / Wave",
       "family": "Core / Hardcore",
       "price": "Gratuit",
       "status": "onsale",
@@ -585,7 +585,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Electronic / Experimental / Punk / Rock / Metal",
+      "genre": "Metal / Rock / Electronic / Experimental / Punk",
       "family": "Heavy / Thrash",
       "price": "Gratuit",
       "status": "onsale",
@@ -628,7 +628,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Experimental / Rock / Metal",
+      "genre": "Metal / Rock / Experimental",
       "family": "Heavy / Thrash",
       "price": "Gratuit",
       "status": "onsale",
@@ -1004,6 +1004,27 @@
       "sourceUrl": "https://www.legrandmix.com/agenda/alcest-agriculture",
       "sources": [
         "grand-mix"
+      ]
+    },
+    {
+      "id": "2027-03-19-botanique-malthusian",
+      "date": "2027-03-19",
+      "time": null,
+      "artist": "Malthusian",
+      "support": [
+        "Coscradh"
+      ],
+      "venue": "Botanique",
+      "city": "Bruxelles",
+      "country": "BE",
+      "genre": "Death metal",
+      "family": "Death / Black",
+      "price": null,
+      "status": "onsale",
+      "ticketUrl": "https://botanique.be/fr/concert/malthusian-coscradh-2027",
+      "sourceUrl": "https://botanique.be/fr/concert/malthusian-coscradh-2027",
+      "sources": [
+        "botanique"
       ]
     },
     {
@@ -1413,7 +1434,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Punk / Hardcore / Metal",
+      "genre": "Hardcore / Metal / Punk",
       "family": "Core / Hardcore",
       "price": "Gratuit",
       "status": "onsale",

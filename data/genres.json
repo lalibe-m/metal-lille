@@ -612,6 +612,12 @@
   ],
   "checkedAt": "2026-10-26"
  },
+ "armel": {
+  "name": "Armel",
+  "id": "14918593-445f-4a11-b7fc-565cdf4b6c68",
+  "tags": [],
+  "checkedAt": "2026-12-03"
+ },
  "artist talk w fatoumata diawara": {
   "name": "Artist Talk w/Fatoumata Diawara",
   "id": null,
@@ -1071,6 +1077,12 @@
   ],
   "checkedAt": "2026-10-26"
  },
+ "bloom ruin": {
+  "name": "Bloom & Ruin",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-03"
+ },
  "blowsom anaysa": {
   "name": "Blowsom Anaysa",
   "id": null,
@@ -1421,7 +1433,7 @@
   "name": "Charlotte Adigéry & Bolis Pupul",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-03"
+  "checkedAt": "2026-12-03"
  },
  "cheapjewels": {
   "name": "cheapjewels",
@@ -1527,6 +1539,45 @@
    }
   ],
   "checkedAt": "2026-10-30"
+ },
+ "christopher cross": {
+  "name": "Christopher Cross",
+  "id": "883e4ba4-8ccc-47ed-81df-df51e41792a9",
+  "tags": [
+   {
+    "name": "soft rock",
+    "count": 4
+   },
+   {
+    "name": "rock",
+    "count": 3
+   },
+   {
+    "name": "ballad",
+    "count": 2
+   },
+   {
+    "name": "classic pop and rock",
+    "count": 2
+   },
+   {
+    "name": "pop",
+    "count": 1
+   },
+   {
+    "name": "singer-songwriter",
+    "count": 1
+   },
+   {
+    "name": "aor",
+    "count": 1
+   },
+   {
+    "name": "yacht rock",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-03"
  },
  "ciska ciska": {
   "name": "Ciska Ciska",
@@ -2262,6 +2313,17 @@
   "tags": [],
   "checkedAt": "2026-11-12"
  },
+ "downtown boys": {
+  "name": "Downtown Boys",
+  "id": "4bab4841-5584-4c04-a933-3f537fbe3aad",
+  "tags": [
+   {
+    "name": "post-punk",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-03"
+ },
  "drag king": {
   "name": "Drag King",
   "id": "0f3ad531-90c8-45c1-a8b7-6f8ceda48ae2",
@@ -2963,6 +3025,12 @@
   ],
   "checkedAt": "2026-10-26"
  },
+ "fred the healers": {
+  "name": "Fred & The Healers",
+  "id": "da78f98b-b1d2-424e-b22a-7162bc399131",
+  "tags": [],
+  "checkedAt": "2026-12-03"
+ },
  "frederik daelemans": {
   "name": "Frederik Daelemans",
   "id": "2516cb40-b93c-463d-b5f7-8a8090e40e5e",
@@ -3451,6 +3519,12 @@
    }
   ],
   "checkedAt": "2026-10-27"
+ },
+ "habiter les nuits": {
+  "name": "HABITER LES NUITS",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-03"
  },
  "hamers": {
   "name": "Hamers",
@@ -4378,7 +4452,7 @@
   "name": "Jezus Eik",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-02"
+  "checkedAt": "2026-12-03"
  },
  "jgrrey": {
   "name": "JGrrey",
@@ -4430,6 +4504,12 @@
   "id": "de5a35ea-a2ba-46b2-aac3-5c00fe5d0904",
   "tags": [],
   "checkedAt": "2026-11-25"
+ },
+ "johan papaconstantino": {
+  "name": "Johan Papaconstantino",
+  "id": "96f1237d-177e-4c86-9217-2804f82384f1",
+  "tags": [],
+  "checkedAt": "2026-12-03"
  },
  "john coltrane 100 joe lovano x melissa aldana x nduduzo m": {
   "name": "(John) Coltrane 100: Joe Lovano x Melissa Aldana x Nduduzo M",
@@ -5014,6 +5094,12 @@
   "tags": [],
   "checkedAt": "2026-11-07"
  },
+ "ku leuven x ab talk music for everyone inclusion in the mu": {
+  "name": "KU Leuven x AB Talk: Music for everyone? Inclusion in the mu",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-03"
+ },
  "l a sagne": {
   "name": "L.A. Sagne",
   "id": "c1e25b84-b24b-4fb2-aafd-29fe606a097a",
@@ -5177,6 +5263,12 @@
    }
   ],
   "checkedAt": "2026-10-26"
+ },
+ "langue boomerang": {
+  "name": "LANGUE BOOMERANG",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-03"
  },
  "laura gibson": {
   "name": "Laura Gibson",
@@ -5344,6 +5436,12 @@
    }
   ],
   "checkedAt": "2026-10-26"
+ },
+ "lesram": {
+  "name": "Lesram",
+  "id": "a20a43a5-d390-4c58-8d81-aaecfbcf6213",
+  "tags": [],
+  "checkedAt": "2026-12-03"
  },
  "lewis ofman": {
   "name": "LEWIS OFMAN",
@@ -5760,6 +5858,21 @@
   ],
   "checkedAt": "2026-11-14"
  },
+ "malthusian": {
+  "name": "Malthusian",
+  "id": "aeb08a7b-d564-4c8c-9680-95239da996d9",
+  "tags": [
+   {
+    "name": "death metal",
+    "count": 1
+   },
+   {
+    "name": "black metal",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-03"
+ },
  "mammal hands": {
   "name": "Mammal Hands",
   "id": "5fd9d175-1fed-45e5-a2b4-e4e727f34d8b",
@@ -6023,7 +6136,7 @@
   "name": "Matinee concert: Hendrik Lasure presenteert De Val",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-03"
+  "checkedAt": "2026-12-03"
  },
  "matinee eric legnini": {
   "name": "Matinee: Eric Legnini",
@@ -6466,6 +6579,12 @@
   ],
   "checkedAt": "2026-10-26"
  },
+ "moussa mr giscard": {
+  "name": "Moussa + Mr Giscard",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-03"
+ },
  "moving as a giant": {
   "name": "Moving As A Giant",
   "id": "2e99cb5b-9f29-4cff-b48c-92d4c3762af6",
@@ -6617,6 +6736,12 @@
   "id": "15db54df-a4b5-4f93-9905-62829f492024",
   "tags": [],
   "checkedAt": "2026-11-25"
+ },
+ "new date izeah": {
+  "name": "[NEW DATE] Izeah",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-03"
  },
  "new wave experience": {
   "name": "New Wave Experience",
@@ -7752,6 +7877,12 @@
    }
   ],
   "checkedAt": "2026-11-10"
+ },
+ "rikas": {
+  "name": "Rikas",
+  "id": "59c85e04-a68a-4784-a7a0-d362085704ed",
+  "tags": [],
+  "checkedAt": "2026-12-03"
  },
  "rip magic": {
   "name": "RIP Magic",
@@ -10114,6 +10245,21 @@
   "id": "1ac0ad0b-516b-437e-876c-1452b9e78bda",
   "tags": [],
   "checkedAt": "2026-11-25"
+ },
+ "untitled halo": {
+  "name": "untitled (halo)",
+  "id": "defc7b30-587a-4d8d-b405-f8ae5bc70789",
+  "tags": [
+   {
+    "name": "shoegaze",
+    "count": 1
+   },
+   {
+    "name": "dream pop",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-03"
  },
  "uuhai": {
   "name": "Uuhai",
