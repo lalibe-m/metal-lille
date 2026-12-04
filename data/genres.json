@@ -92,6 +92,12 @@
   ],
   "checkedAt": "2026-11-06"
  },
+ "absolutely": {
+  "name": "Absolutely",
+  "id": "30ef765d-f7bb-4e7e-8972-13be03aa4f2c",
+  "tags": [],
+  "checkedAt": "2026-12-04"
+ },
  "accept": {
   "name": "Accept",
   "id": "41f4d85a-0bd7-4602-a3e3-8c47f36efb0a",
@@ -241,6 +247,12 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-10-26"
+ },
+ "afterwork etienne jaumet": {
+  "name": "Afterwork : Étienne Jaumet",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-04"
  },
  "afterwork jonathan personne": {
   "name": "Afterwork : Jonathan Personne",
@@ -2363,6 +2375,17 @@
   "tags": [],
   "checkedAt": "2026-11-30"
  },
+ "dudeontheguitar": {
+  "name": "dudeontheguitar",
+  "id": "21a96b46-3321-42e4-bdfd-b573f62e89fc",
+  "tags": [
+   {
+    "name": "indie pop",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-04"
+ },
  "dummy": {
   "name": "Dummy",
   "id": "20485631-5c2a-4cec-918a-1c7df650c072",
@@ -2798,6 +2821,25 @@
   ],
   "checkedAt": "2026-10-26"
  },
+ "fanny": {
+  "name": "Fanny",
+  "id": "680ed212-93dc-4fd2-8d51-8d560060bd86",
+  "tags": [
+   {
+    "name": "rock",
+    "count": 1
+   },
+   {
+    "name": "glam rock",
+    "count": 1
+   },
+   {
+    "name": "pop rock",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-04"
+ },
  "fat dog": {
   "name": "Fat Dog",
   "id": "8b16f1e6-d960-432b-92d1-70fc3e61176d",
@@ -2948,6 +2990,29 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-11-25"
+ },
+ "florent marchet": {
+  "name": "FLORENT MARCHET",
+  "id": "4b158925-ca51-4764-bda9-5fa0bd81d6e4",
+  "tags": [
+   {
+    "name": "singer-songwriter",
+    "count": 2
+   },
+   {
+    "name": "french",
+    "count": 1
+   },
+   {
+    "name": "french singer",
+    "count": 1
+   },
+   {
+    "name": "todo-works",
+    "count": 0
+   }
+  ],
+  "checkedAt": "2026-12-04"
  },
  "flower face": {
   "name": "Flower Face",
@@ -3596,6 +3661,29 @@
   ],
   "checkedAt": "2026-10-26"
  },
+ "headache": {
+  "name": "Headache",
+  "id": "dbfe559d-594d-43ac-bd72-5e83fe25561b",
+  "tags": [
+   {
+    "name": "electronic",
+    "count": 1
+   },
+   {
+    "name": "poetry",
+    "count": 1
+   },
+   {
+    "name": "spoken word",
+    "count": 1
+   },
+   {
+    "name": "trip hop",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-04"
+ },
  "hedera helix": {
   "name": "Hedera Helix",
   "id": "e2e0b81b-cd4c-4b4e-ba7c-1d934a1c940e",
@@ -4153,7 +4241,7 @@
   "name": "Isabèl Usher",
   "id": "36296839-818e-4ab0-a225-21d1712a7597",
   "tags": [],
-  "checkedAt": "2026-11-04"
+  "checkedAt": "2026-12-04"
  },
  "isabel van gelder": {
   "name": "Isabel van Gelder",
@@ -5182,7 +5270,7 @@
   "name": "LA RVFLEUZE + SHIPPEUR",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-04"
+  "checkedAt": "2026-12-04"
  },
  "lambrini girls": {
   "name": "Lambrini Girls",
@@ -7129,7 +7217,7 @@
   "name": "PÆRISH",
   "id": "4c4f9b03-e97f-4803-8225-67e2ac995fd8",
   "tags": [],
-  "checkedAt": "2026-11-04"
+  "checkedAt": "2026-12-04"
  },
  "p stones of death": {
   "name": "P-stones of death",
