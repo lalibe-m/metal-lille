@@ -548,6 +548,45 @@
   "tags": [],
   "checkedAt": "2026-10-26"
  },
+ "angus julia stone": {
+  "name": "Angus & Julia Stone",
+  "id": "69837400-8e31-4949-aac2-00b46b4df126",
+  "tags": [
+   {
+    "name": "folk",
+    "count": 5
+   },
+   {
+    "name": "indie pop",
+    "count": 2
+   },
+   {
+    "name": "chillout",
+    "count": 1
+   },
+   {
+    "name": "singer-songwriter",
+    "count": 1
+   },
+   {
+    "name": "indie",
+    "count": 1
+   },
+   {
+    "name": "acoustic",
+    "count": 1
+   },
+   {
+    "name": "indie folk",
+    "count": 1
+   },
+   {
+    "name": "angus and julia stone",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-05"
+ },
  "anna tsuchiya": {
   "name": "Anna Tsuchiya",
   "id": null,
@@ -2753,6 +2792,12 @@
   ],
   "checkedAt": "2026-10-26"
  },
+ "eva": {
+  "name": "Eva",
+  "id": "38e2bd6c-c8f0-4e63-ae1e-ccbd2e085772",
+  "tags": [],
+  "checkedAt": "2026-12-05"
+ },
  "evanora unlimited": {
   "name": "Evanora Unlimited",
   "id": "cc76256b-7571-46aa-90bc-a2e7e45db857",
@@ -3100,7 +3145,7 @@
   "name": "Frederik Daelemans",
   "id": "2516cb40-b93c-463d-b5f7-8a8090e40e5e",
   "tags": [],
-  "checkedAt": "2026-10-26"
+  "checkedAt": "2026-12-05"
  },
  "french 79": {
   "name": "FRENCH 79",
@@ -5358,6 +5403,45 @@
   "tags": [],
   "checkedAt": "2026-12-03"
  },
+ "last night": {
+  "name": "Last Night",
+  "id": "8efeb597-c003-459f-bc82-3acc52c77abf",
+  "tags": [
+   {
+    "name": "garage punk",
+    "count": 1
+   },
+   {
+    "name": "hardcore",
+    "count": 1
+   },
+   {
+    "name": "paris",
+    "count": 1
+   },
+   {
+    "name": "post-punk",
+    "count": 1
+   },
+   {
+    "name": "punk",
+    "count": 1
+   },
+   {
+    "name": "rock'n'roll",
+    "count": 1
+   },
+   {
+    "name": "oi",
+    "count": 1
+   },
+   {
+    "name": "anarcho-punk",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-05"
+ },
  "laura gibson": {
   "name": "Laura Gibson",
   "id": "002379ce-27d5-4084-9a5d-4fd28335d9cb",
@@ -5410,6 +5494,12 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-11-25"
+ },
+ "le petit dej des partenaires": {
+  "name": "Le petit déj' des partenaires",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-05"
  },
  "le premier dimanche de decembre": {
   "name": "Le premier dimanche de décembre",
@@ -5559,6 +5649,12 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-11-13"
+ },
+ "linlin live": {
+  "name": "LINLIN (live)",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-05"
  },
  "linlin live guest": {
   "name": "LINLIN (live) + Guest",
@@ -6014,7 +6110,7 @@
   "name": "Marichka RE_Connection",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-05"
+  "checkedAt": "2026-12-05"
  },
  "marika hackman": {
   "name": "Marika Hackman",
@@ -7452,6 +7548,21 @@
   "tags": [],
   "checkedAt": "2026-12-01"
  },
+ "pleymo": {
+  "name": "Pleymo",
+  "id": "71280101-265e-48ad-a1b4-983f386ef2e8",
+  "tags": [
+   {
+    "name": "nu metal",
+    "count": 3
+   },
+   {
+    "name": "french",
+    "count": 2
+   }
+  ],
+  "checkedAt": "2026-12-05"
+ },
  "poison ruin": {
   "name": "Poison Ruïn",
   "id": "99e1a3c4-3f44-4c6d-9098-5380e3056fae",
@@ -8139,6 +8250,37 @@
   ],
   "checkedAt": "2026-11-19"
  },
+ "salvia": {
+  "name": "Salvia",
+  "id": "cdb90bb5-2b8f-4365-ab1d-b58c34d1b9e7",
+  "tags": [
+   {
+    "name": "progressive metal",
+    "count": 1
+   },
+   {
+    "name": "shoegaze",
+    "count": 1
+   },
+   {
+    "name": "metal",
+    "count": 1
+   },
+   {
+    "name": "ambient",
+    "count": 1
+   },
+   {
+    "name": "post-metal",
+    "count": 1
+   },
+   {
+    "name": "post-rock",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-05"
+ },
  "sam quealy": {
   "name": "SAM QUEALY",
   "id": "f6c94a77-1c13-4ef0-880a-ff9264e5070c",
@@ -8323,6 +8465,25 @@
   ],
   "checkedAt": "2026-11-13"
  },
+ "she keeps bees": {
+  "name": "She Keeps Bees",
+  "id": "849a5e80-67d6-46b0-b986-657b13faaa10",
+  "tags": [
+   {
+    "name": "blues rock",
+    "count": 1
+   },
+   {
+    "name": "indie rock",
+    "count": 1
+   },
+   {
+    "name": "garage rock",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-05"
+ },
  "sheng": {
   "name": "Sheng",
   "id": "fbf8dcb1-8a69-4935-8292-112ceca430a0",
@@ -8425,6 +8586,12 @@
   "id": "88f0bc3b-48aa-4723-bbc7-dbcdd16b36eb",
   "tags": [],
   "checkedAt": "2026-11-25"
+ },
+ "sim01": {
+  "name": "Sim01",
+  "id": "564c804e-4585-4a87-b4c6-7f51a3f1fd8b",
+  "tags": [],
+  "checkedAt": "2026-12-05"
  },
  "skinshape": {
   "name": "Skinshape",
@@ -8795,6 +8962,12 @@
   "id": "356a9d03-79bd-4783-aec5-5dd84bbce169",
   "tags": [],
   "checkedAt": "2026-10-26"
+ },
+ "sunday morning concert annelies monsere goldscammer": {
+  "name": "Sunday morning concert: Annelies Monseré & Goldscammer",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-05"
  },
  "sunday morning concert catharina evens": {
   "name": "Sunday Morning concert: Catharina Evens",
@@ -9723,6 +9896,33 @@
   ],
   "checkedAt": "2026-10-27"
  },
+ "the rumjacks": {
+  "name": "The Rumjacks",
+  "id": "aac8a458-8709-4d6b-964c-19fd9b2d7552",
+  "tags": [
+   {
+    "name": "celtic punk",
+    "count": 4
+   },
+   {
+    "name": "australia",
+    "count": 1
+   },
+   {
+    "name": "folk",
+    "count": 0
+   },
+   {
+    "name": "punk",
+    "count": 0
+   },
+   {
+    "name": "celtic",
+    "count": 0
+   }
+  ],
+  "checkedAt": "2026-12-05"
+ },
  "the sheepdogs": {
   "name": "The Sheepdogs",
   "id": "5b03776b-6987-4ccb-81ed-1c5fe00f9dfa",
@@ -10545,6 +10745,12 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-11-25"
+ },
+ "warm me up barz records": {
+  "name": "WARM ME UP : Barz Records",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-05"
  },
  "wat doet een booker programmator": {
   "name": "Wat Doet Een Booker & Programmator?",
