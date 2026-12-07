@@ -1,12 +1,11 @@
 {
-  "updatedAt": "2026-12-06T13:36:03.873Z",
+  "updatedAt": "2026-12-07T15:28:45.380Z",
   "sources": [
     {
       "id": "concerts-metal",
       "label": "concerts-metal.com",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 403 sur https://lille.concerts-metal.com/"
+      "ok": true,
+      "count": 41
     },
     {
       "id": "black-lab",
@@ -18,7 +17,7 @@
       "id": "aeronef",
       "label": "L'Aéronef",
       "ok": true,
-      "count": 712
+      "count": 704
     },
     {
       "id": "grand-mix",
@@ -42,13 +41,13 @@
       "id": "ancienne-belgique",
       "label": "Ancienne Belgique",
       "ok": true,
-      "count": 205
+      "count": 206
     },
     {
       "id": "magasin-4",
       "label": "Magasin 4",
       "ok": true,
-      "count": 12
+      "count": 11
     },
     {
       "id": "botanique",
@@ -66,7 +65,7 @@
       "id": "wilde-westen",
       "label": "Wilde Westen (De Kreun)",
       "ok": true,
-      "count": 53
+      "count": 54
     },
     {
       "id": "kinky-star",
@@ -78,31 +77,10 @@
       "id": "rockerill",
       "label": "Rockerill",
       "ok": true,
-      "count": 6
+      "count": 7
     }
   ],
   "events": [
-    {
-      "id": "2026-12-06-magasin-4-portrayal-of-guilt",
-      "date": "2026-12-06",
-      "time": "19:30",
-      "artist": "Portrayal Of Guilt",
-      "support": [
-        "Crouch"
-      ],
-      "venue": "Magasin 4",
-      "city": "Bruxelles",
-      "country": "BE",
-      "genre": "Black Metal / Post-Metal",
-      "family": "Post-metal",
-      "price": "15 €",
-      "status": "onsale",
-      "ticketUrl": "https://magasin4.stager.co/shop/default/events/111684843",
-      "sourceUrl": "https://www.magasin4.be/concerts/51936/2026-12-06/",
-      "sources": [
-        "magasin-4"
-      ]
-    },
     {
       "id": "2026-12-10-ancienne-belgique-channel-zero",
       "date": "2026-12-10",
@@ -139,6 +117,29 @@
       "sourceUrl": "https://www.abconcerts.be/fr/agenda/channel-zero/a10Qw000003bNiMIAU",
       "sources": [
         "ancienne-belgique"
+      ]
+    },
+    {
+      "id": "2026-12-11-rockerill-werly",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "artist": "Werly",
+      "support": [
+        "Pretty Much Average",
+        "Peter & The Test Tube Babies",
+        "Johnny Guerrero"
+      ],
+      "venue": "Rockerill",
+      "city": "Charleroi",
+      "country": "BE",
+      "genre": "Punk / Crust / Noise / Metal moderne",
+      "family": "Core / Hardcore",
+      "price": "15 €",
+      "status": "onsale",
+      "ticketUrl": "https://shop.utick.net/?pos=ROCKERILL&module=ACTIVITYSERIEDETAILS&s=8D8AD534-931D-0C2F-4C5D-87F3FA5C6E7E",
+      "sourceUrl": "https://www.rockerill.com/agenda/apunkalypse-now-peter-the-test-tube-babies-pretty-much-average-werly-52026/",
+      "sources": [
+        "rockerill"
       ]
     },
     {
@@ -329,6 +330,25 @@
       ]
     },
     {
+      "id": "2026-12-18-parvis-yvon-delporte-fulguur",
+      "date": "2026-12-18",
+      "time": null,
+      "artist": "Fulguur",
+      "support": [],
+      "venue": "Parvis Yvon Delporte",
+      "city": "Lomme",
+      "country": "FR",
+      "genre": "Metal",
+      "family": "Heavy / Thrash",
+      "price": null,
+      "status": "unknown",
+      "ticketUrl": null,
+      "sourceUrl": "https://www.concerts-metal.com/concert_-_Fulguur_-_Marche_de_Noel_de_Lomme-288754.html",
+      "sources": [
+        "concerts-metal"
+      ]
+    },
+    {
       "id": "2026-12-31-kinky-star-rewilding",
       "date": "2026-12-31",
       "time": "21:00",
@@ -339,7 +359,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Hip Hop / Rave / Metal / Rock",
+      "genre": "Metal / Rock / Rave / Hip Hop",
       "family": "Heavy / Thrash",
       "price": "Gratuit",
       "status": "onsale",
@@ -396,18 +416,24 @@
       "date": "2027-01-14",
       "time": "19:00",
       "artist": "Rhapsody Of Fire",
-      "support": [],
+      "support": [
+        "Aeon Gods",
+        "Rock Out",
+        "Serious Black",
+        "Subterranean Masquerade"
+      ],
       "venue": "The Black Lab",
       "city": "Wasquehal",
       "country": "FR",
-      "genre": "Power metal",
+      "genre": "Symphonic Power Metal",
       "family": "Power / Prog",
       "price": "30 €",
       "status": "onsale",
       "ticketUrl": "https://theblacklab.fr/agenda/rhapsody-of-fire/",
-      "sourceUrl": "https://theblacklab.fr/agenda/rhapsody-of-fire/",
+      "sourceUrl": "https://www.concerts-metal.com/concert_-_Motocultor_Across_Europe_Tour_2027-252235.html",
       "sources": [
-        "black-lab"
+        "black-lab",
+        "concerts-metal"
       ]
     },
     {
@@ -463,7 +489,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Hip Hop / Classical / Downtempo / Ambient / Folk / Hardcore / Industrial / Pop / Psychedelic / World / Gentse Feesten / JonGeduld / Plan.K / Rave / Comedy / Jazz / Metal / Reggae / Blues / Rock / Electronic / Experimental / Punk / Wave",
+      "genre": "Metal / Blues / Rock / Classical / Downtempo / Ambient / Folk / Hardcore / Industrial / Pop / Psychedelic / World / Gentse Feesten / JonGeduld / Plan.K / Rave / Comedy / Hip Hop / Jazz / Reggae / Electronic / Experimental / Punk / Wave",
       "family": "Core / Hardcore",
       "price": "Gratuit",
       "status": "onsale",
@@ -514,21 +540,22 @@
       ]
     },
     {
-      "id": "2027-01-28-grand-mix-the-ocean-a-a-williams",
+      "id": "2027-01-28-grand-mix-the-ocean",
       "date": "2027-01-28",
       "time": "20:00",
-      "artist": "The Ocean + A.A. Williams",
+      "artist": "The Ocean",
       "support": [],
       "venue": "Le Grand Mix",
       "city": "Tourcoing",
       "country": "FR",
-      "genre": "Metal",
-      "family": "Heavy / Thrash",
+      "genre": "Atmospheric Sludge Metal",
+      "family": "Post-metal",
       "price": null,
       "status": "onsale",
       "ticketUrl": "https://www.legrandmix.com/agenda/the_ocean",
-      "sourceUrl": "https://www.legrandmix.com/agenda/the_ocean",
+      "sourceUrl": "https://www.concerts-metal.com/concert_-_The_Ocean_-_Solaris_Tour_2027-277429.html",
       "sources": [
+        "concerts-metal",
         "grand-mix"
       ]
     },
@@ -538,20 +565,21 @@
       "time": "20:00",
       "artist": "Resolve",
       "support": [
-        "Silent Planet",
-        "Spleen"
+        "SPLEEN",
+        "Silent Planet"
       ],
       "venue": "The Black Lab",
       "city": "Wasquehal",
       "country": "FR",
-      "genre": "Hardcore punk",
+      "genre": "Metalcore",
       "family": "Core / Hardcore",
       "price": "32 €",
       "status": "onsale",
       "ticketUrl": "https://theblacklab.fr/agenda/resolve-silent-planet-spleen/",
-      "sourceUrl": "https://theblacklab.fr/agenda/resolve-silent-planet-spleen/",
+      "sourceUrl": "https://www.concerts-metal.com/concert_-_Resolve_-_Tour_2027-250143.html",
       "sources": [
-        "black-lab"
+        "black-lab",
+        "concerts-metal"
       ]
     },
     {
@@ -627,14 +655,15 @@
       "venue": "The Black Lab",
       "city": "Wasquehal",
       "country": "FR",
-      "genre": "Melodic death metal",
+      "genre": "Melodic Death Metal",
       "family": "Death / Black",
       "price": "27 €",
       "status": "onsale",
       "ticketUrl": "https://theblacklab.fr/agenda/the-black-dahlia-murder/",
-      "sourceUrl": "https://theblacklab.fr/agenda/the-black-dahlia-murder/",
+      "sourceUrl": "https://www.concerts-metal.com/concert_-_The_Black_Dahlia_Murder_-_Two_Decades_of_Nocturnal_Tour_2027-258160.html",
       "sources": [
-        "black-lab"
+        "black-lab",
+        "concerts-metal"
       ]
     },
     {
@@ -747,18 +776,22 @@
       "date": "2027-02-16",
       "time": "19:00",
       "artist": "Stick To Your Guns",
-      "support": [],
+      "support": [
+        "Elwood Stray",
+        "Windwaker"
+      ],
       "venue": "The Black Lab",
       "city": "Wasquehal",
       "country": "FR",
-      "genre": "Hardcore punk",
+      "genre": "Metalcore",
       "family": "Core / Hardcore",
       "price": "26 €",
       "status": "onsale",
       "ticketUrl": "https://theblacklab.fr/agenda/stick-to-your-guns-2/",
-      "sourceUrl": "https://theblacklab.fr/agenda/stick-to-your-guns-2/",
+      "sourceUrl": "https://www.concerts-metal.com/concert_-_Stick_To_Your_Guns___Elwood_Stray___Windwaker-286480.html",
       "sources": [
-        "black-lab"
+        "black-lab",
+        "concerts-metal"
       ]
     },
     {
@@ -811,14 +844,15 @@
       "venue": "The Black Lab",
       "city": "Wasquehal",
       "country": "FR",
-      "genre": "Stoner psyché",
+      "genre": "Stoner Rock",
       "family": "Doom / Stoner",
       "price": "25 €",
       "status": "onsale",
       "ticketUrl": "https://theblacklab.fr/agenda/colour-haze-smokemaster/",
-      "sourceUrl": "https://theblacklab.fr/agenda/colour-haze-smokemaster/",
+      "sourceUrl": "https://www.concerts-metal.com/concert_-_Colour_Haze___Smokemaster-283672.html",
       "sources": [
         "black-lab",
+        "concerts-metal",
         "manuel"
       ]
     },
@@ -872,14 +906,15 @@
       "venue": "The Black Lab",
       "city": "Wasquehal",
       "country": "FR",
-      "genre": "Atmospheric black metal",
+      "genre": "Black Metal",
       "family": "Death / Black",
       "price": "25 €",
       "status": "onsale",
       "ticketUrl": "https://theblacklab.fr/agenda/houle-can-bardd-galibot/",
-      "sourceUrl": "https://theblacklab.fr/agenda/houle-can-bardd-galibot/",
+      "sourceUrl": "https://www.concerts-metal.com/concert_-_Houle_-_Goelophobia_Tour_2027-279504.html",
       "sources": [
-        "black-lab"
+        "black-lab",
+        "concerts-metal"
       ]
     },
     {
@@ -968,21 +1003,24 @@
       ]
     },
     {
-      "id": "2027-03-19-grand-mix-alcest-agriculture",
+      "id": "2027-03-19-grand-mix-alcest",
       "date": "2027-03-19",
       "time": "20:00",
-      "artist": "Alcest + Agriculture",
-      "support": [],
+      "artist": "Alcest",
+      "support": [
+        "Agriculture"
+      ],
       "venue": "Le Grand Mix",
       "city": "Tourcoing",
       "country": "FR",
-      "genre": "Metal",
-      "family": "Heavy / Thrash",
+      "genre": "Blackgaze",
+      "family": "Death / Black",
       "price": null,
       "status": "onsale",
       "ticketUrl": "https://www.legrandmix.com/agenda/alcest-agriculture",
-      "sourceUrl": "https://www.legrandmix.com/agenda/alcest-agriculture",
+      "sourceUrl": "https://www.concerts-metal.com/concert_-_Alcest_-_Tour_2027-267478.html",
       "sources": [
+        "concerts-metal",
         "grand-mix"
       ]
     },
@@ -1011,19 +1049,22 @@
       "id": "2027-03-20-black-lab-uuhai",
       "date": "2027-03-20",
       "time": "19:30",
-      "artist": "Uuhai",
-      "support": [],
+      "artist": "Uuhaï",
+      "support": [
+        "Acyl"
+      ],
       "venue": "The Black Lab",
       "city": "Wasquehal",
       "country": "FR",
-      "genre": "Folk metal",
+      "genre": "Folk Metal",
       "family": "Power / Prog",
       "price": "30 €",
       "status": "onsale",
       "ticketUrl": "https://theblacklab.fr/agenda/uuhai-2/",
-      "sourceUrl": "https://theblacklab.fr/agenda/uuhai-2/",
+      "sourceUrl": "https://www.concerts-metal.com/concert_-_Uuhai___Acyl-255222.html",
       "sources": [
-        "black-lab"
+        "black-lab",
+        "concerts-metal"
       ]
     },
     {
@@ -1247,6 +1288,25 @@
       ]
     },
     {
+      "id": "2027-04-30-de-kreun-dyscordia",
+      "date": "2027-04-30",
+      "time": "19:00",
+      "artist": "Dyscordia",
+      "support": [],
+      "venue": "De Kreun",
+      "city": "Kortrijk",
+      "country": "BE",
+      "genre": "Progressive metal",
+      "family": "Power / Prog",
+      "price": "22 €",
+      "status": "onsale",
+      "ticketUrl": "https://apps.ticketmatic.com/widgets/wilde_westen/addtickets?event=480384713504&l=nl",
+      "sourceUrl": "https://www.wildewesten.be/nl/event/dyscordia-6",
+      "sources": [
+        "wilde-westen"
+      ]
+    },
+    {
       "id": "2027-05-07-black-lab-black-lab-tribute-fest-nu-metal",
       "date": "2027-05-07",
       "time": "19:00",
@@ -1281,14 +1341,15 @@
       "venue": "The Black Lab",
       "city": "Wasquehal",
       "country": "FR",
-      "genre": "Heavy rock",
-      "family": "Heavy / Thrash",
+      "genre": "Stoner Rock",
+      "family": "Doom / Stoner",
       "price": "24 €",
       "status": "onsale",
       "ticketUrl": "https://theblacklab.fr/agenda/1000mods-the-well/",
-      "sourceUrl": "https://theblacklab.fr/agenda/1000mods-the-well/",
+      "sourceUrl": "https://www.concerts-metal.com/concert_-_1000mods_-_Europe__27-284968.html",
       "sources": [
-        "black-lab"
+        "black-lab",
+        "concerts-metal"
       ]
     },
     {
@@ -1547,21 +1608,22 @@
       "id": "2027-12-02-aeronef-pleymo",
       "date": "2027-12-02",
       "time": "20:00",
-      "artist": "PLEYMO",
+      "artist": "Pleymo",
       "support": [
         "Guest"
       ],
       "venue": "L'Aéronef",
       "city": "Lille",
       "country": "FR",
-      "genre": "Nu metal",
+      "genre": "Nu Metal",
       "family": "Indus / Nu",
       "price": null,
       "status": "onsale",
       "ticketUrl": "https://aeronef.fr/agenda/pleymo",
-      "sourceUrl": "https://aeronef.fr/agenda/pleymo",
+      "sourceUrl": "https://www.concerts-metal.com/concert_-_Pleymo_-_Tour_2027-288447.html",
       "sources": [
-        "aeronef"
+        "aeronef",
+        "concerts-metal"
       ]
     }
   ]

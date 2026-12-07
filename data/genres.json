@@ -228,13 +228,13 @@
   "name": "AÉRO CAMPUS TOUR 2026",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-07"
+  "checkedAt": "2026-12-07"
  },
  "aero teenage tour 2026": {
   "name": "AERO TEENAGE TOUR 2026",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-07"
+  "checkedAt": "2026-12-07"
  },
  "afroplug connect": {
   "name": "Afroplug Connect",
@@ -1396,6 +1396,12 @@
   "tags": [],
   "checkedAt": "2026-11-18"
  },
+ "carolina deslandes": {
+  "name": "Carolina Deslandes",
+  "id": "5e6e6791-0a88-44a5-8264-c6a2277f41e3",
+  "tags": [],
+  "checkedAt": "2026-12-07"
+ },
  "carpenter brut": {
   "name": "Carpenter Brut",
   "id": "303abdee-ffca-4685-a582-6aaaefd81b01",
@@ -1472,7 +1478,7 @@
   "name": "Chapelier Fou",
   "id": "e95d5542-401d-4319-9918-7cbbc507b758",
   "tags": [],
-  "checkedAt": "2026-11-06"
+  "checkedAt": "2026-12-07"
  },
  "charles": {
   "name": "Charles",
@@ -2480,6 +2486,17 @@
    }
   ],
   "checkedAt": "2026-10-26"
+ },
+ "dyscordia": {
+  "name": "Dyscordia",
+  "id": "3170a3d2-716c-4dfb-89f4-c1cba2304dd8",
+  "tags": [
+   {
+    "name": "progressive metal",
+    "count": 2
+   }
+  ],
+  "checkedAt": "2026-12-07"
  },
  "ebbb": {
   "name": "Ebbb",
@@ -3746,6 +3763,12 @@
   "tags": [],
   "checkedAt": "2026-11-25"
  },
+ "helen": {
+  "name": "Helen",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-07"
+ },
  "helena casella": {
   "name": "Helena Casella",
   "id": "e7e27572-d1cf-4b8d-8c86-3749cac6cfb7",
@@ -4585,6 +4608,12 @@
    }
   ],
   "checkedAt": "2026-10-26"
+ },
+ "jet van der steen": {
+  "name": "jet van der steen",
+  "id": "a14525c8-0400-49c7-b13d-c60a0738fc41",
+  "tags": [],
+  "checkedAt": "2026-12-07"
  },
  "jeux d enfants": {
   "name": "Jeux d'Enfants",
@@ -6435,6 +6464,12 @@
   "tags": [],
   "checkedAt": "2026-11-25"
  },
+ "megane brescich": {
+  "name": "Megane Brescich",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-07"
+ },
  "melanie c": {
   "name": "Melanie C",
   "id": "25b509ef-48ad-461b-a0bc-94cdddb8c919",
@@ -7141,6 +7176,12 @@
   "id": "74a7ebef-394e-4cee-90b7-efcc254c6c7a",
   "tags": [],
   "checkedAt": "2026-11-25"
+ },
+ "on monte le son": {
+  "name": "On monte le son !",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-07"
  },
  "ooralise punchlyn": {
   "name": "OORALISE Punchlyn",
@@ -7966,6 +8007,12 @@
   "tags": [],
   "checkedAt": "2026-11-25"
  },
+ "rap beatmaking": {
+  "name": "Rap & Beatmaking",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-07"
+ },
  "razorlight": {
   "name": "Razorlight",
   "id": "f2cb0435-d643-4fab-9587-fdb0279330a7",
@@ -8004,6 +8051,12 @@
    }
   ],
   "checkedAt": "2026-10-26"
+ },
+ "red lighta crew": {
+  "name": "Red Lighta Crew",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-07"
  },
  "rene biname": {
   "name": "René Binamé",
@@ -9275,6 +9328,12 @@
    }
   ],
   "checkedAt": "2026-10-26"
+ },
+ "the atomic sessions live": {
+  "name": "The Atomic Sessions Live",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-07"
  },
  "the avalanches": {
   "name": "The Avalanches",
@@ -10813,6 +10872,18 @@
   ],
   "checkedAt": "2026-10-26"
  },
+ "week van de belgische muziek belgian worldwide music night": {
+  "name": "Week van de Belgische Muziek: Belgian Worldwide Music Night",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-07"
+ },
+ "week van de belgische muziek flanders folk awards": {
+  "name": "Week van de Belgische muziek: Flanders Folk Awards",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-07"
+ },
  "weekend nachos": {
   "name": "Weekend Nachos",
   "id": "f2ddd6e8-ef48-4d65-8940-a755491a5fde",
@@ -10839,6 +10910,12 @@
    }
   ],
   "checkedAt": "2026-10-26"
+ },
+ "werly": {
+  "name": "Werly",
+  "id": "144de834-b2ba-496f-96c5-962d167c5492",
+  "tags": [],
+  "checkedAt": "2026-12-07"
  },
  "westside cowboy": {
   "name": "Westside Cowboy",
