@@ -542,6 +542,17 @@
   "tags": [],
   "checkedAt": "2026-11-18"
  },
+ "anfisa letyago": {
+  "name": "Anfisa Letyago",
+  "id": "f98ca939-7406-409b-8ee5-fcc9c777efa4",
+  "tags": [
+   {
+    "name": "techno",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-08"
+ },
  "angel bat dawid": {
   "name": "Angel Bat Dawid",
   "id": "b48d7422-680f-495e-9c98-fdbdfe76807a",
@@ -2090,6 +2101,17 @@
   ],
   "checkedAt": "2026-10-26"
  },
+ "dennis ferrer": {
+  "name": "Dennis Ferrer",
+  "id": "a163dbd2-4ec1-416b-af45-64f9ce31351f",
+  "tags": [
+   {
+    "name": "hip hop rnb and dance hall",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-08"
+ },
  "desire johnny jewel": {
   "name": "Desire & Johnny Jewel",
   "id": null,
@@ -3005,6 +3027,12 @@
   "tags": [],
   "checkedAt": "2026-11-25"
  },
+ "felhur andro unss": {
+  "name": "FELHUR & ANDRO + UNSS",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-08"
+ },
  "felicette": {
   "name": "Félicette",
   "id": "a5a29ae1-2485-4424-a6dc-bdf6e758fa53",
@@ -3226,6 +3254,12 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-11-25"
+ },
+ "gabbro in gabbro screening": {
+  "name": "Gabbro in Gabbro screening",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-08"
  },
  "gallowstreet": {
   "name": "Gallowstreet",
@@ -4633,6 +4667,45 @@
   "tags": [],
   "checkedAt": "2026-11-27"
  },
+ "joachim pastor": {
+  "name": "Joachim Pastor",
+  "id": "d5e6dad5-b01b-4f4e-8642-ea79a69a6ebc",
+  "tags": [
+   {
+    "name": "pop",
+    "count": 1
+   },
+   {
+    "name": "drum and bass",
+    "count": 1
+   },
+   {
+    "name": "dance",
+    "count": 1
+   },
+   {
+    "name": "techno",
+    "count": 1
+   },
+   {
+    "name": "electronica",
+    "count": 1
+   },
+   {
+    "name": "tech house",
+    "count": 1
+   },
+   {
+    "name": "progressive house",
+    "count": 1
+   },
+   {
+    "name": "edm",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-08"
+ },
  "joe jackson": {
   "name": "Joe Jackson",
   "id": "07f6d469-38f3-46da-9cfa-2f532422b84e",
@@ -4704,6 +4777,12 @@
    }
   ],
   "checkedAt": "2026-10-26"
+ },
+ "jojo bebop": {
+  "name": "Jojo Bebop",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-08"
  },
  "jojo bepop": {
   "name": "Jojo Bepop",
@@ -4778,6 +4857,21 @@
    }
   ],
   "checkedAt": "2026-10-26"
+ },
+ "joyhauser": {
+  "name": "Joyhauser",
+  "id": "bd79872c-44d3-422e-be24-5452521c3795",
+  "tags": [
+   {
+    "name": "techno",
+    "count": 2
+   },
+   {
+    "name": "peak time techno",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-08"
  },
  "jpegmafia": {
   "name": "JPEGMAFIA",
@@ -8013,6 +8107,41 @@
   "tags": [],
   "checkedAt": "2026-12-07"
  },
+ "raxon": {
+  "name": "Raxon",
+  "id": "e3c93fa4-b6fb-4ec8-bd8f-529881174478",
+  "tags": [
+   {
+    "name": "house",
+    "count": 1
+   },
+   {
+    "name": "deep house",
+    "count": 1
+   },
+   {
+    "name": "techno",
+    "count": 1
+   },
+   {
+    "name": "tech house",
+    "count": 1
+   },
+   {
+    "name": "melodic techno",
+    "count": 1
+   },
+   {
+    "name": "melodic house",
+    "count": 1
+   },
+   {
+    "name": "peak time techno",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-08"
+ },
  "razorlight": {
   "name": "Razorlight",
   "id": "f2cb0435-d643-4fab-9587-fdb0279330a7",
@@ -9314,6 +9443,17 @@
   ],
   "checkedAt": "2026-11-24"
  },
+ "tempers": {
+  "name": "Tempers",
+  "id": "70e0a6cc-887b-473b-b563-32883fda61a3",
+  "tags": [
+   {
+    "name": "synthpop",
+    "count": 2
+   }
+  ],
+  "checkedAt": "2026-12-08"
+ },
  "temples": {
   "name": "Temples",
   "id": "1916fc94-bf9c-4ba2-90b0-22ebb5444d57",
@@ -9901,7 +10041,7 @@
   "name": "The Ocean + A.A. Williams",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-07"
+  "checkedAt": "2026-12-08"
  },
  "the prestige": {
   "name": "The Prestige",
@@ -10430,6 +10570,12 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-10-26"
+ },
+ "tube alloys": {
+  "name": "Tube Alloys",
+  "id": "275ad1ee-3866-401d-ba03-c5bc79f04fc3",
+  "tags": [],
+  "checkedAt": "2026-12-08"
  },
  "tuesday violence": {
   "name": "Tuesday Violence",
