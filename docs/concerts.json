@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:35:06.606Z",
+  "updatedAt": "2026-12-09T17:59:14.537Z",
   "sources": [
     {
       "id": "concerts-metal",
@@ -18,7 +18,7 @@
       "id": "aeronef",
       "label": "L'Aéronef",
       "ok": true,
-      "count": 696
+      "count": 704
     },
     {
       "id": "grand-mix",
@@ -42,7 +42,7 @@
       "id": "ancienne-belgique",
       "label": "Ancienne Belgique",
       "ok": true,
-      "count": 207
+      "count": 206
     },
     {
       "id": "magasin-4",
@@ -60,25 +60,25 @@
       "id": "vk-concerts",
       "label": "VK Concerts",
       "ok": true,
-      "count": 19
+      "count": 20
     },
     {
       "id": "wilde-westen",
       "label": "Wilde Westen (De Kreun)",
       "ok": true,
-      "count": 54
+      "count": 53
     },
     {
       "id": "kinky-star",
       "label": "Kinky Star",
       "ok": true,
-      "count": 25
+      "count": 26
     },
     {
       "id": "rockerill",
       "label": "Rockerill",
       "ok": true,
-      "count": 13
+      "count": 14
     }
   ],
   "events": [
@@ -360,7 +360,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Hip Hop / Metal / Rave / Rock",
+      "genre": "Rave / Hip Hop / Metal / Rock",
       "family": "Heavy / Thrash",
       "price": "Gratuit",
       "status": "onsale",
@@ -437,7 +437,6 @@
       "time": "19:00",
       "artist": "Imminence",
       "support": [
-        "House of Protection",
         "August Burns Red"
       ],
       "venue": "Ancienne Belgique",
@@ -484,7 +483,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Blues / Classical / Downtempo / Ambient / Electronic / Experimental / Folk / Hardcore / Hip Hop / Industrial / Jazz / Metal / Pop / Psychedelic / Punk / Rave / Reggae / Rock / Wave / World / Comedy / Gentse Feesten / JonGeduld / Plan.K",
+      "genre": "Rave / Comedy / Hip Hop / Jazz / Metal / Reggae / Blues / Rock / Electronic / Experimental / Punk / Wave / JonGeduld / Plan.K / Classical / Downtempo / Ambient / Folk / Hardcore / Industrial / Pop / Psychedelic / World / Gentse Feesten",
       "family": "Core / Hardcore",
       "price": "Gratuit",
       "status": "onsale",
@@ -586,7 +585,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Electronic / Experimental / Metal / Punk / Rock",
+      "genre": "Metal / Rock / Electronic / Experimental / Punk",
       "family": "Heavy / Thrash",
       "price": "Gratuit",
       "status": "onsale",
@@ -629,7 +628,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Experimental / Metal / Rock",
+      "genre": "Metal / Rock / Experimental",
       "family": "Heavy / Thrash",
       "price": "Gratuit",
       "status": "onsale",

@@ -207,6 +207,12 @@
   ],
   "checkedAt": "2026-10-26"
  },
+ "adolina": {
+  "name": "Adolina",
+  "id": "1e9dd606-fb53-41a9-ba30-8a22e0c1c63d",
+  "tags": [],
+  "checkedAt": "2026-12-09"
+ },
  "adult dvd": {
   "name": "Adult DVD",
   "id": "3daddca6-34a3-47b1-91a5-a1bff99c98dc",
@@ -1232,6 +1238,12 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-10-26"
+ },
+ "born at midnite": {
+  "name": "Born At Midnite",
+  "id": "4fb9dff0-79e2-431f-a49e-d84b50916fe7",
+  "tags": [],
+  "checkedAt": "2026-12-09"
  },
  "boy harsher choir boy": {
   "name": "BOY HARSHER + Choir Boy",
@@ -3491,6 +3503,12 @@
   ],
   "checkedAt": "2026-10-26"
  },
+ "gondwana records presents phi psonics": {
+  "name": "Gondwana Records presents Phi-Psonics",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-09"
+ },
  "gong": {
   "name": "Gong",
   "id": "5927990e-34bb-493f-b5da-b7b28d43698f",
@@ -4056,6 +4074,33 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-10-26"
+ },
+ "hurray for the riff raff": {
+  "name": "Hurray For The Riff Raff",
+  "id": "b053efc9-e8ea-474a-981f-a3c6fffcc694",
+  "tags": [
+   {
+    "name": "folk",
+    "count": 2
+   },
+   {
+    "name": "singer-songwriter",
+    "count": 2
+   },
+   {
+    "name": "country",
+    "count": 2
+   },
+   {
+    "name": "americana",
+    "count": 2
+   },
+   {
+    "name": "independent",
+    "count": 2
+   }
+  ],
+  "checkedAt": "2026-12-09"
  },
  "hypersenses": {
   "name": "HYPERSENSES",
@@ -5667,6 +5712,17 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-10-26"
+ },
+ "le vibrazioni": {
+  "name": "Le Vibrazioni",
+  "id": "1b7ca15d-dfee-4b1a-a2f1-41962096c3c8",
+  "tags": [
+   {
+    "name": "italian",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-09"
  },
  "leed": {
   "name": "LEED",
@@ -7703,6 +7759,12 @@
   ],
   "checkedAt": "2026-10-26"
  },
+ "plantrekkersessie het belgisch muzieklandschap uitgelegd": {
+  "name": "Plantrekkersessie: Het Belgisch Muzieklandschap Uitgelegd",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-09"
+ },
  "plastik plastik": {
   "name": "plastik/plastik",
   "id": "b43530b6-bd96-4bc0-9bc2-c1e6a8e38483",
@@ -8645,6 +8707,17 @@
   "id": "b089a098-e8ff-4476-ad4e-f38914061ba1",
   "tags": [],
   "checkedAt": "2026-10-26"
+ },
+ "sex mask": {
+  "name": "Sex Mask",
+  "id": "ce890917-f15b-4158-bce2-8b061451d43a",
+  "tags": [
+   {
+    "name": "post-punk",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-09"
  },
  "sha la lees": {
   "name": "Sha-La-Lees",
@@ -10392,6 +10465,12 @@
   "tags": [],
   "checkedAt": "2026-11-11"
  },
+ "thurston moore group merzbow": {
+  "name": "THURSTON MOORE GROUP + MERZBOW",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-09"
+ },
  "thylacine": {
   "name": "THYLACINE",
   "id": "e095407c-4103-4c66-b616-0dab1db05106",
@@ -10448,6 +10527,12 @@
    }
   ],
   "checkedAt": "2026-11-24"
+ },
+ "todiefor": {
+  "name": "TODIEFOR",
+  "id": "7c8e4f6b-0c29-4427-aa19-d7795fa13a52",
+  "tags": [],
+  "checkedAt": "2026-12-09"
  },
  "tom baldetti tome 1": {
   "name": "TOM BALDETTI – Tome 1",
