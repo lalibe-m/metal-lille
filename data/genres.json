@@ -1530,7 +1530,7 @@
   "name": "chest.",
   "id": "0c1a1419-6e6e-4343-ab29-319bbcfb9c4f",
   "tags": [],
-  "checkedAt": "2026-11-10"
+  "checkedAt": "2026-12-10"
  },
  "children of simone": {
   "name": "Children Of Simone",
@@ -3273,6 +3273,12 @@
   "tags": [],
   "checkedAt": "2026-12-08"
  },
+ "gabrielle verleyen": {
+  "name": "Gabrielle Verleyen",
+  "id": "2b5d38af-6470-4770-9916-d4a141b57d96",
+  "tags": [],
+  "checkedAt": "2026-12-10"
+ },
  "gallowstreet": {
   "name": "Gallowstreet",
   "id": "8df29c7e-c4bb-4bb0-8f40-531235850553",
@@ -3303,7 +3309,7 @@
   "name": "GANS + COWBOY HUNTERS",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-10"
+  "checkedAt": "2026-12-10"
  },
  "gelukkig zijn sessie": {
   "name": "Gelukkig Zijn Sessie",
@@ -3380,6 +3386,33 @@
    }
   ],
   "checkedAt": "2026-11-03"
+ },
+ "giant sand": {
+  "name": "Giant Sand",
+  "id": "249eb550-505e-43ef-ac50-e8c605706ff1",
+  "tags": [
+   {
+    "name": "alternative rock",
+    "count": 1
+   },
+   {
+    "name": "american",
+    "count": 1
+   },
+   {
+    "name": "country",
+    "count": 1
+   },
+   {
+    "name": "alternative country",
+    "count": 1
+   },
+   {
+    "name": "desert rock",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-10"
  },
  "gilla band": {
   "name": "Gilla Band",
@@ -4445,6 +4478,21 @@
    }
   ],
   "checkedAt": "2026-10-26"
+ },
+ "iseo dodosound": {
+  "name": "Iseo & Dodosound",
+  "id": "ff72c795-b37b-4cf5-a04d-f4768b4af7a1",
+  "tags": [
+   {
+    "name": "reggae",
+    "count": 1
+   },
+   {
+    "name": "dub",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-10"
  },
  "isia": {
   "name": "Isïa",
@@ -5681,7 +5729,7 @@
   "name": "LC&H",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-05"
+  "checkedAt": "2026-12-10"
  },
  "le gouter concert d ao": {
   "name": "Le goûter concert d'Ão",
@@ -7594,6 +7642,12 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-11-25"
+ },
+ "paul loiseau": {
+  "name": "Paul Loiseau",
+  "id": "bfa0c81b-1103-4bed-8405-df4b93cd3e67",
+  "tags": [],
+  "checkedAt": "2026-12-10"
  },
  "peaches": {
   "name": "PEACHES",
@@ -10319,6 +10373,12 @@
   ],
   "checkedAt": "2026-10-26"
  },
+ "the velcro": {
+  "name": "The Velcro",
+  "id": "4f270cc0-d172-47f4-b720-03d696dbcf08",
+  "tags": [],
+  "checkedAt": "2026-12-10"
+ },
  "the wailers": {
   "name": "The Wailers",
   "id": "c9e99d40-4a2c-4ca7-ac5b-e842264ee271",
@@ -10497,6 +10557,17 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-10-26"
+ },
+ "timar": {
+  "name": "Timar",
+  "id": "77e39bf6-c28b-46e8-980c-bd6fe5c7d0f7",
+  "tags": [
+   {
+    "name": "hip hop",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-10"
  },
  "tiny habits": {
   "name": "Tiny Habits",

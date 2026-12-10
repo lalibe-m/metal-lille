@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T17:59:14.537Z",
+  "updatedAt": "2026-12-10T19:47:50.054Z",
   "sources": [
     {
       "id": "concerts-metal",
@@ -24,7 +24,7 @@
       "id": "grand-mix",
       "label": "Le Grand Mix",
       "ok": true,
-      "count": 530
+      "count": 508
     },
     {
       "id": "cave-aux-poetes",
@@ -66,7 +66,7 @@
       "id": "wilde-westen",
       "label": "Wilde Westen (De Kreun)",
       "ok": true,
-      "count": 53
+      "count": 52
     },
     {
       "id": "kinky-star",
@@ -113,7 +113,7 @@
       "genre": "Thrash metal",
       "family": "Heavy / Thrash",
       "price": null,
-      "status": "onsale",
+      "status": "soldout",
       "ticketUrl": "https://www.abconcerts.be/fr/agenda/channel-zero/a10Qw000003bNiMIAU",
       "sourceUrl": "https://www.abconcerts.be/fr/agenda/channel-zero/a10Qw000003bNiMIAU",
       "sources": [
@@ -320,7 +320,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Metal / Rock",
+      "genre": "Rock / Metal",
       "family": "Heavy / Thrash",
       "price": "Gratuit",
       "status": "onsale",
@@ -360,7 +360,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Rave / Hip Hop / Metal / Rock",
+      "genre": "Rock / Hip Hop / Metal / Rave",
       "family": "Heavy / Thrash",
       "price": "Gratuit",
       "status": "onsale",
@@ -483,7 +483,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Rave / Comedy / Hip Hop / Jazz / Metal / Reggae / Blues / Rock / Electronic / Experimental / Punk / Wave / JonGeduld / Plan.K / Classical / Downtempo / Ambient / Folk / Hardcore / Industrial / Pop / Psychedelic / World / Gentse Feesten",
+      "genre": "Comedy / Punk / Rock / Jazz / JonGeduld / Plan.K / Reggae / Blues / Electronic / Experimental / Wave / Hip Hop / Metal / Rave / Classical / Downtempo / Ambient / Folk / Hardcore / Industrial / Pop / Psychedelic / World / Gentse Feesten",
       "family": "Core / Hardcore",
       "price": "Gratuit",
       "status": "onsale",
@@ -585,7 +585,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Metal / Rock / Electronic / Experimental / Punk",
+      "genre": "Punk / Rock / Electronic / Experimental / Metal",
       "family": "Heavy / Thrash",
       "price": "Gratuit",
       "status": "onsale",
@@ -628,7 +628,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Metal / Rock / Experimental",
+      "genre": "Rock / Experimental / Metal",
       "family": "Heavy / Thrash",
       "price": "Gratuit",
       "status": "onsale",
@@ -866,7 +866,9 @@
       "date": "2027-03-01",
       "time": "19:00",
       "artist": "Saxon",
-      "support": [],
+      "support": [
+        "Blaze Bayley"
+      ],
       "venue": "Ancienne Belgique",
       "city": "Bruxelles",
       "country": "BE",
