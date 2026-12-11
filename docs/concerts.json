@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:47:50.054Z",
+  "updatedAt": "2026-12-11T21:01:30.744Z",
   "sources": [
     {
       "id": "concerts-metal",
@@ -18,19 +18,19 @@
       "id": "aeronef",
       "label": "L'Aéronef",
       "ok": true,
-      "count": 704
+      "count": 696
     },
     {
       "id": "grand-mix",
       "label": "Le Grand Mix",
       "ok": true,
-      "count": 508
+      "count": 497
     },
     {
       "id": "cave-aux-poetes",
       "label": "La Cave aux Poètes",
       "ok": true,
-      "count": 6
+      "count": 7
     },
     {
       "id": "metaphone",
@@ -42,13 +42,13 @@
       "id": "ancienne-belgique",
       "label": "Ancienne Belgique",
       "ok": true,
-      "count": 206
+      "count": 210
     },
     {
       "id": "magasin-4",
       "label": "Magasin 4",
       "ok": true,
-      "count": 12
+      "count": 11
     },
     {
       "id": "botanique",
@@ -66,7 +66,7 @@
       "id": "wilde-westen",
       "label": "Wilde Westen (De Kreun)",
       "ok": true,
-      "count": 52
+      "count": 53
     },
     {
       "id": "kinky-star",
@@ -82,25 +82,6 @@
     }
   ],
   "events": [
-    {
-      "id": "2026-12-10-ancienne-belgique-channel-zero",
-      "date": "2026-12-10",
-      "time": "19:00",
-      "artist": "Channel Zero",
-      "support": [],
-      "venue": "Ancienne Belgique",
-      "city": "Bruxelles",
-      "country": "BE",
-      "genre": "Thrash metal",
-      "family": "Heavy / Thrash",
-      "price": null,
-      "status": "onsale",
-      "ticketUrl": "https://www.abconcerts.be/fr/agenda/channel-zero/a10Qw000003bNiLIAU",
-      "sourceUrl": "https://www.abconcerts.be/fr/agenda/channel-zero/a10Qw000003bNiLIAU",
-      "sources": [
-        "ancienne-belgique"
-      ]
-    },
     {
       "id": "2026-12-11-ancienne-belgique-channel-zero",
       "date": "2026-12-11",
@@ -205,7 +186,7 @@
     {
       "id": "2026-12-16-botanique-hippotraktor",
       "date": "2026-12-16",
-      "time": null,
+      "time": "18:30",
       "artist": "Hippotraktor",
       "support": [
         "PIGZ"
@@ -215,7 +196,7 @@
       "country": "BE",
       "genre": "Progressive metal",
       "family": "Power / Prog",
-      "price": null,
+      "price": "20.5 €",
       "status": "onsale",
       "ticketUrl": "https://botanique.be/fr/concert/hippotraktor-pigz-2026",
       "sourceUrl": "https://botanique.be/fr/concert/hippotraktor-pigz-2026",
@@ -360,7 +341,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Rock / Hip Hop / Metal / Rave",
+      "genre": "Hip Hop / Rock / Rave / Metal",
       "family": "Heavy / Thrash",
       "price": "Gratuit",
       "status": "onsale",
@@ -483,7 +464,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Comedy / Punk / Rock / Jazz / JonGeduld / Plan.K / Reggae / Blues / Electronic / Experimental / Wave / Hip Hop / Metal / Rave / Classical / Downtempo / Ambient / Folk / Hardcore / Industrial / Pop / Psychedelic / World / Gentse Feesten",
+      "genre": "Electronic / Hip Hop / Experimental / Punk / Wave / Folk / Pop / Psychedelic / Rock / Blues / Classical / Downtempo / Ambient / Hardcore / Industrial / World / Gentse Feesten / Rave / Comedy / Jazz / JonGeduld / Plan.K / Metal / Reggae",
       "family": "Core / Hardcore",
       "price": "Gratuit",
       "status": "onsale",
@@ -585,7 +566,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Punk / Rock / Electronic / Experimental / Metal",
+      "genre": "Electronic / Experimental / Punk / Rock / Metal",
       "family": "Heavy / Thrash",
       "price": "Gratuit",
       "status": "onsale",
@@ -628,7 +609,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Rock / Experimental / Metal",
+      "genre": "Experimental / Rock / Metal",
       "family": "Heavy / Thrash",
       "price": "Gratuit",
       "status": "onsale",
@@ -950,27 +931,6 @@
       ]
     },
     {
-      "id": "2027-03-12-botanique-guilt",
-      "date": "2027-03-12",
-      "time": null,
-      "artist": "Guilt",
-      "support": [
-        "Lovesome"
-      ],
-      "venue": "Botanique",
-      "city": "Bruxelles",
-      "country": "BE",
-      "genre": "Hardcore",
-      "family": "Core / Hardcore",
-      "price": null,
-      "status": "onsale",
-      "ticketUrl": "https://botanique.be/fr/concert/guilt-lovesome-2027",
-      "sourceUrl": "https://botanique.be/fr/concert/guilt-lovesome-2027",
-      "sources": [
-        "botanique"
-      ]
-    },
-    {
       "id": "2027-03-19-grand-mix-alcest-agriculture",
       "date": "2027-03-19",
       "time": "20:00",
@@ -1165,6 +1125,25 @@
       "sources": [
         "aeronef",
         "concerts-metal"
+      ]
+    },
+    {
+      "id": "2027-04-03-hof-doolhof-2027-gratis",
+      "date": "2027-04-03",
+      "time": "14:30",
+      "artist": "Doolhof 2027 *gratis*",
+      "support": [],
+      "venue": "HOF",
+      "city": "Kortrijk",
+      "country": "BE",
+      "genre": "Hard & Heavy",
+      "family": "Heavy / Thrash",
+      "price": "0 €",
+      "status": "onsale",
+      "ticketUrl": "https://fb.me/e/4jZEVcVte",
+      "sourceUrl": "https://www.wildewesten.be/nl/event/doolhof-2027-gratis",
+      "sources": [
+        "wilde-westen"
       ]
     },
     {
@@ -1468,6 +1447,28 @@
       "sources": [
         "aeronef",
         "concerts-metal"
+      ]
+    },
+    {
+      "id": "2027-09-21-ancienne-belgique-cannibal-corpse",
+      "date": "2027-09-21",
+      "time": "19:00",
+      "artist": "Cannibal Corpse",
+      "support": [
+        "Deicide",
+        "Kataklysm"
+      ],
+      "venue": "Ancienne Belgique",
+      "city": "Bruxelles",
+      "country": "BE",
+      "genre": "Death metal",
+      "family": "Death / Black",
+      "price": null,
+      "status": "onsale",
+      "ticketUrl": "https://www.abconcerts.be/fr/agenda/cannibal-corpse/a10Qw00000LWZeUIAX",
+      "sourceUrl": "https://www.abconcerts.be/fr/agenda/cannibal-corpse/a10Qw00000LWZeUIAX",
+      "sources": [
+        "ancienne-belgique"
       ]
     },
     {

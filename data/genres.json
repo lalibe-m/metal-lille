@@ -1287,6 +1287,12 @@
   "tags": [],
   "checkedAt": "2026-11-25"
  },
+ "bulie jordeaux": {
+  "name": "Bulie Jordeaux",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-11"
+ },
  "bunt": {
   "name": "BUNT.",
   "id": "070d3e4b-8559-4fd4-af63-4535ed1f69c9",
@@ -1412,6 +1418,29 @@
   "id": "52b27910-93ef-4a6f-8eca-05dcb3772c2b",
   "tags": [],
   "checkedAt": "2026-11-25"
+ },
+ "cannibal corpse": {
+  "name": "Cannibal Corpse",
+  "id": "af8e4cc5-ef54-458d-a194-7b210acf638f",
+  "tags": [
+   {
+    "name": "death metal",
+    "count": 18
+   },
+   {
+    "name": "brutal death metal",
+    "count": 0
+   },
+   {
+    "name": "alliteration",
+    "count": 0
+   },
+   {
+    "name": "estados unidos",
+    "count": 0
+   }
+  ],
+  "checkedAt": "2026-12-11"
  },
  "cappella mariana metamorfosi dialogue des voix": {
   "name": "Cappella Mariana: Metamorfosi, Dialogue Des Voix",
@@ -1864,6 +1893,12 @@
   "tags": [],
   "checkedAt": "2026-11-14"
  },
+ "d juno": {
+  "name": "(D)Juno",
+  "id": "10ea29c6-c918-4efe-9282-911074706dc6",
+  "tags": [],
+  "checkedAt": "2026-12-11"
+ },
  "dad magic": {
   "name": "Dad Magic",
   "id": "f71b203c-45ef-4532-86c1-dc99f8a93e18",
@@ -2142,6 +2177,12 @@
   "tags": [],
   "checkedAt": "2026-11-17"
  },
+ "dez mona": {
+  "name": "Dez Mona",
+  "id": "ff713c8b-7cb8-41ca-b456-5597f18ff0b5",
+  "tags": [],
+  "checkedAt": "2026-12-11"
+ },
  "diana burkot pussy riot": {
   "name": "Diana Burkot (Pussy Riot)",
   "id": null,
@@ -2376,6 +2417,12 @@
    }
   ],
   "checkedAt": "2026-10-30"
+ },
+ "doolhof 2027 gratis": {
+  "name": "Doolhof 2027 *gratis*",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-11"
  },
  "dope purple": {
   "name": "Dope Purple",
@@ -4549,6 +4596,12 @@
   "tags": [],
   "checkedAt": "2026-11-20"
  },
+ "jacques janvier": {
+  "name": "Jacques Janvier",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-11"
+ },
  "jade": {
   "name": "Jäde",
   "id": "22bec108-cd77-4b50-a9dd-449239909bf9",
@@ -5056,6 +5109,12 @@
   "tags": [],
   "checkedAt": "2026-10-26"
  },
+ "jungle by night": {
+  "name": "Jungle By Night",
+  "id": "0c40e00b-212d-4561-881a-e979791d8fe2",
+  "tags": [],
+  "checkedAt": "2026-12-11"
+ },
  "junio jocol": {
   "name": "JUNIO JOCOL",
   "id": null,
@@ -5233,6 +5292,12 @@
    }
   ],
   "checkedAt": "2026-11-25"
+ },
+ "kazdoura": {
+  "name": "Kazdoura",
+  "id": "625dc2a8-ae61-4f57-a141-998e24f54b8a",
+  "tags": [],
+  "checkedAt": "2026-12-11"
  },
  "keinevision": {
   "name": "Keinevision",
@@ -6033,6 +6098,12 @@
    }
   ],
   "checkedAt": "2026-12-01"
+ },
+ "longtemps la nuit": {
+  "name": "Longtemps la Nuit",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-11"
  },
  "lonnie holley w nelson patton indre jurgeleviciute": {
   "name": "Lonnie Holley w/ Nelson Patton & Indré Jurgeleviciute",
@@ -7062,6 +7133,12 @@
   "tags": [],
   "checkedAt": "2026-11-25"
  },
+ "muziekproductie advanced met yungsnem": {
+  "name": "MUZIEKPRODUCTIE (ADVANCED) met Yungsnem",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-11"
+ },
  "my first time": {
   "name": "My First Time",
   "id": "c9f52853-8e09-4bdf-a261-1904c722f9a0",
@@ -7190,7 +7267,7 @@
   "name": "New Wave Experience",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-11"
+  "checkedAt": "2026-12-11"
  },
  "night lives kristine tj gersen": {
   "name": "NIGHT LIVES | Kristine Tjøgersen",
@@ -7362,6 +7439,37 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-10-26"
+ },
+ "olive": {
+  "name": "Olive",
+  "id": "39e82ca1-733e-4203-a00f-c6a70a371625",
+  "tags": [
+   {
+    "name": "british",
+    "count": 2
+   },
+   {
+    "name": "trip hop",
+    "count": 2
+   },
+   {
+    "name": "electronic",
+    "count": 1
+   },
+   {
+    "name": "uk",
+    "count": 1
+   },
+   {
+    "name": "english",
+    "count": 1
+   },
+   {
+    "name": "rock and indie",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-11"
  },
  "oliver symons": {
   "name": "Oliver Symons",
@@ -7567,6 +7675,12 @@
    }
   ],
   "checkedAt": "2026-10-26"
+ },
+ "otomo yoshihide chris pitsiokos duo": {
+  "name": "Otomo Yoshihide & Chris Pitsiokos duo",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-11"
  },
  "overmono live": {
   "name": "OVERMONO (LIVE)",
@@ -8522,6 +8636,12 @@
   "id": "03b0c0ae-cea0-4ffc-9b64-0ee7952ebe37",
   "tags": [],
   "checkedAt": "2026-11-25"
+ },
+ "roza": {
+  "name": "ROZA",
+  "id": "82fd0ec2-21a2-4e84-9568-aa0a34ff662f",
+  "tags": [],
+  "checkedAt": "2026-12-11"
  },
  "ruthee": {
   "name": "Ruthee",
@@ -9771,7 +9891,7 @@
   "name": "The Bronx / Mariachi El Bronx",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-10"
+  "checkedAt": "2026-12-11"
  },
  "the cat empire": {
   "name": "The Cat Empire",
@@ -10523,7 +10643,7 @@
   "name": "Thunderwadde?",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-11"
+  "checkedAt": "2026-12-11"
  },
  "thurston moore group merzbow": {
   "name": "THURSTON MOORE GROUP + MERZBOW",
@@ -10971,13 +11091,13 @@
   "name": "V-Ksaar presents ROUGHEURE",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-11"
+  "checkedAt": "2026-12-11"
  },
  "v kurated 19": {
   "name": "V-Kurated #19",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-11"
+  "checkedAt": "2026-12-11"
  },
  "vacra": {
   "name": "VACRA",
@@ -11046,6 +11166,21 @@
    }
   ],
   "checkedAt": "2026-11-16"
+ },
+ "viva suecia": {
+  "name": "Viva Suecia",
+  "id": "7cf4537a-6c0f-47f9-827b-c4cc830cab92",
+  "tags": [
+   {
+    "name": "indie",
+    "count": 1
+   },
+   {
+    "name": "spanish",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-11"
  },
  "vk unplugged 013": {
   "name": "VK Unplugged 013",
