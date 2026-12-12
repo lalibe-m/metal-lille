@@ -1196,7 +1196,7 @@
   "name": "Bonnacons of Doom",
   "id": "87b6ebb9-2fa0-4af8-81a5-3f46b1eac6b1",
   "tags": [],
-  "checkedAt": "2026-11-12"
+  "checkedAt": "2026-12-12"
  },
  "bonnie prince billy": {
   "name": "Bonnie 'Prince' Billy",
@@ -1266,8 +1266,41 @@
  "brainstory": {
   "name": "Brainstory",
   "id": "b4b34d3d-acc0-44e9-a55f-1e47d3a0947a",
-  "tags": [],
-  "checkedAt": "2026-11-12"
+  "tags": [
+   {
+    "name": "jazz",
+    "count": 1
+   },
+   {
+    "name": "indie rock",
+    "count": 1
+   },
+   {
+    "name": "soul",
+    "count": 1
+   },
+   {
+    "name": "psychedelic",
+    "count": 1
+   },
+   {
+    "name": "indie pop",
+    "count": 1
+   },
+   {
+    "name": "neo-psychedelia",
+    "count": 1
+   },
+   {
+    "name": "soul jazz",
+    "count": 1
+   },
+   {
+    "name": "pop soul",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-12"
  },
  "broken back": {
   "name": "BROKEN BACK",
@@ -1903,7 +1936,7 @@
   "name": "Dad Magic",
   "id": "f71b203c-45ef-4532-86c1-dc99f8a93e18",
   "tags": [],
-  "checkedAt": "2026-11-12"
+  "checkedAt": "2026-12-12"
  },
  "dalaidrama dewaere": {
   "name": "DALAÏDRAMA Dewaere",
@@ -7180,6 +7213,17 @@
   ],
   "checkedAt": "2026-10-27"
  },
+ "myra": {
+  "name": "Myra",
+  "id": "0ddd00fe-622f-425d-91b8-9ad5de7b9350",
+  "tags": [
+   {
+    "name": "pop",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-12"
+ },
  "namiddagconcert johan verminnen afscheid van een zanger": {
   "name": "Namiddagconcert: Johan Verminnen, Afscheid Van Een Zanger",
   "id": null,
@@ -9150,6 +9194,25 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-11-26"
+ },
+ "slow pulp": {
+  "name": "Slow Pulp",
+  "id": "00505f51-68a8-45fc-b6d6-51be64751378",
+  "tags": [
+   {
+    "name": "indie rock",
+    "count": 2
+   },
+   {
+    "name": "bedroom pop",
+    "count": 2
+   },
+   {
+    "name": "female vocals",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-12"
  },
  "sniper": {
   "name": "Sniper",
