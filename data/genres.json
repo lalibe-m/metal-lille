@@ -2091,6 +2091,12 @@
   ],
   "checkedAt": "2026-11-11"
  },
+ "dansfeestje de belgische editie 2": {
+  "name": "DANSFEESTJE: De Belgische Editie #2",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-16"
+ },
  "daoud": {
   "name": "daoud",
   "id": "0d56df5b-9a94-42cc-9590-5bb42daecb63",
@@ -2189,6 +2195,12 @@
    }
   ],
   "checkedAt": "2026-11-11"
+ },
+ "dawuna": {
+  "name": "Dawuna",
+  "id": "0c8cee13-0f3c-4238-9f65-d5e87ac48a67",
+  "tags": [],
+  "checkedAt": "2026-12-16"
  },
  "de grote crate records muziekquiz": {
   "name": "De Grote Crate Records Muziekquiz!",
@@ -4866,6 +4878,12 @@
   ],
   "checkedAt": "2026-11-06"
  },
+ "jazz cats 2027": {
+  "name": "Jazz Cats 2027",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-16"
+ },
  "jeanjass": {
   "name": "JeanJass",
   "id": "5ab77d5d-f95f-4d95-b6bf-286ea3bd1a64",
@@ -7210,6 +7228,12 @@
   ],
   "checkedAt": "2026-11-08"
  },
+ "moira project seedy liars tijo waterlily": {
+  "name": "Moïra Project + Seedy Liars + Tijo + waterlily",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-16"
+ },
  "monodriver": {
   "name": "Monodriver",
   "id": null,
@@ -7637,6 +7661,45 @@
   "name": "Noordkaap x De Mens",
   "id": null,
   "tags": [],
+  "checkedAt": "2026-12-16"
+ },
+ "northlane": {
+  "name": "Northlane",
+  "id": "f4e44995-1890-42a0-a6c1-9185b71655fa",
+  "tags": [
+   {
+    "name": "metalcore",
+    "count": 7
+   },
+   {
+    "name": "djent",
+    "count": 5
+   },
+   {
+    "name": "industrial metal",
+    "count": 4
+   },
+   {
+    "name": "progressive metal",
+    "count": 4
+   },
+   {
+    "name": "metal",
+    "count": 3
+   },
+   {
+    "name": "nu metal",
+    "count": 3
+   },
+   {
+    "name": "alternative metal",
+    "count": 3
+   },
+   {
+    "name": "melodic metalcore",
+    "count": 3
+   }
+  ],
   "checkedAt": "2026-12-16"
  },
  "nouvelle vague": {
@@ -8895,6 +8958,12 @@
    }
   ],
   "checkedAt": "2026-11-10"
+ },
+ "river into lake solo": {
+  "name": "River Into Lake (solo)",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-16"
  },
  "robbing millions": {
   "name": "Robbing Millions",
@@ -11986,6 +12055,12 @@
    }
   ],
   "checkedAt": "2026-10-26"
+ },
+ "yerai cortes": {
+  "name": "Yerai Cortés",
+  "id": "9c9a7d26-8598-481e-a3aa-a51c6be8f0ac",
+  "tags": [],
+  "checkedAt": "2026-12-16"
  },
  "yndling": {
   "name": "Yndling",
