@@ -59,6 +59,17 @@
   ],
   "checkedAt": "2026-10-26"
  },
+ "6 days of justice": {
+  "name": "6 Days of Justice",
+  "id": "9e646d4c-630f-49ec-a4db-6f41681b6fe3",
+  "tags": [
+   {
+    "name": "metalcore",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-16"
+ },
  "a beginner s guide to charles mingus door guy peters": {
   "name": "A beginner's guide to Charles Mingus door Guy Peters",
   "id": null,
@@ -253,6 +264,12 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-10-26"
+ },
+ "afterwork blumi": {
+  "name": "Afterwork : Blumi",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-16"
  },
  "afterwork etienne jaumet": {
   "name": "Afterwork : Étienne Jaumet",
@@ -786,7 +803,7 @@
   "name": "Baba Stiltz",
   "id": "0232892e-48a1-422f-ac3c-ee323e6ba9df",
   "tags": [],
-  "checkedAt": "2026-11-04"
+  "checkedAt": "2026-12-16"
  },
  "babe haven": {
   "name": "Babe Haven",
@@ -921,6 +938,12 @@
   "tags": [],
   "checkedAt": "2026-11-18"
  },
+ "beesau": {
+  "name": "Béesau",
+  "id": "1b461a27-86bc-427e-8b54-9ef0520d7b3d",
+  "tags": [],
+  "checkedAt": "2026-12-16"
+ },
  "belgian beatbox championship 2026": {
   "name": "Belgian Beatbox Championship 2026",
   "id": null,
@@ -950,6 +973,12 @@
   "id": "95781b35-1634-4ec2-8a3e-9c6248fd7f32",
   "tags": [],
   "checkedAt": "2026-12-14"
+ },
+ "bezette stad": {
+  "name": "Bezette Stad",
+  "id": "62fdf389-ebf4-48e2-8747-52d575938bdf",
+  "tags": [],
+  "checkedAt": "2026-12-16"
  },
  "big brave": {
   "name": "Big Brave",
@@ -1192,6 +1221,12 @@
   "tags": [],
   "checkedAt": "2026-11-25"
  },
+ "bon entendeur": {
+  "name": "Bon Entendeur",
+  "id": "c6217a1f-da06-4760-aeef-3dc7aea999dc",
+  "tags": [],
+  "checkedAt": "2026-12-16"
+ },
  "bonnacons of doom": {
   "name": "Bonnacons of Doom",
   "id": "87b6ebb9-2fa0-4af8-81a5-3f46b1eac6b1",
@@ -1351,6 +1386,25 @@
   ],
   "checkedAt": "2026-10-27"
  },
+ "burning heads": {
+  "name": "Burning Heads",
+  "id": "ffbe6832-9ab2-465e-8154-050d3a85b61d",
+  "tags": [
+   {
+    "name": "french",
+    "count": 1
+   },
+   {
+    "name": "reggae",
+    "count": 1
+   },
+   {
+    "name": "punk rock",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-16"
+ },
  "bury tomorrow": {
   "name": "Bury Tomorrow",
   "id": "95c4e9ef-291b-4f94-8bc9-2b00e76eacb0",
@@ -1365,6 +1419,12 @@
    }
   ],
   "checkedAt": "2026-10-26"
+ },
+ "c ur gruyere": {
+  "name": "Cœur Gruyère",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-16"
  },
  "cage fight": {
   "name": "Cage Fight",
@@ -3409,6 +3469,12 @@
   "tags": [],
   "checkedAt": "2026-12-10"
  },
+ "gaspar claus ana lua caiano": {
+  "name": "GASPAR CLAUS + ANA LUA CAIANO",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-16"
+ },
  "gelukkig zijn sessie": {
   "name": "Gelukkig Zijn Sessie",
   "id": null,
@@ -4014,6 +4080,37 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-11-25"
+ },
+ "henge": {
+  "name": "HENGE",
+  "id": "47b63ff9-7c33-4747-921b-7410f92adbb2",
+  "tags": [
+   {
+    "name": "nom",
+    "count": 1
+   },
+   {
+    "name": "goo",
+    "count": 1
+   },
+   {
+    "name": "cosmic dross",
+    "count": 1
+   },
+   {
+    "name": "zpor",
+    "count": 1
+   },
+   {
+    "name": "grok",
+    "count": 1
+   },
+   {
+    "name": "xenopsych",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-16"
  },
  "heretoir": {
   "name": "Heretoir",
@@ -5405,6 +5502,17 @@
   "tags": [],
   "checkedAt": "2026-11-26"
  },
+ "khali": {
+  "name": "Khali",
+  "id": "b5c72510-11b4-45ce-afed-f8c54570cc84",
+  "tags": [
+   {
+    "name": "hip hop",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-16"
+ },
  "kick off 2026 dj contest": {
   "name": "Kick-Off 2026 : DJ CONTEST",
   "id": null,
@@ -5529,6 +5637,12 @@
   "id": "fc012a5a-2a30-4765-9057-32b18bb81a9e",
   "tags": [],
   "checkedAt": "2026-10-27"
+ },
+ "kobie wolf": {
+  "name": "Kobie Wolf",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-16"
  },
  "kodaline": {
   "name": "Kodaline",
@@ -6397,6 +6511,17 @@
   ],
   "checkedAt": "2026-10-26"
  },
+ "madou": {
+  "name": "Madou",
+  "id": "6d7f88c2-a4d5-4da9-803c-8e1fc2a5ebbd",
+  "tags": [
+   {
+    "name": "kleinkunst",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-16"
+ },
  "madra salach": {
   "name": "MADRA SALACH",
   "id": "83d40c8f-6940-4510-864e-6126644a44f3",
@@ -6536,7 +6661,7 @@
   "name": "Maria Violenza",
   "id": "f68bb859-2161-47c4-94aa-7874342dc8c2",
   "tags": [],
-  "checkedAt": "2026-11-16"
+  "checkedAt": "2026-12-16"
  },
  "marichka re connection": {
   "name": "Marichka RE_Connection",
@@ -7508,6 +7633,12 @@
   "tags": [],
   "checkedAt": "2026-11-21"
  },
+ "noordkaap x de mens": {
+  "name": "Noordkaap x De Mens",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-16"
+ },
  "nouvelle vague": {
   "name": "Nouvelle Vague",
   "id": "b017a7ae-e5ee-4675-bb13-c83346134971",
@@ -8121,6 +8252,18 @@
   "tags": [],
   "checkedAt": "2026-12-14"
  },
+ "play reeks elektrische gitaar tom barbier": {
+  "name": "PLAY-reeks: Elektrische Gitaar (Tom Barbier)",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-16"
+ },
+ "play reeks vrouwenpopkoor pieter jan blomme": {
+  "name": "PLAY-reeks: Vrouwenpopkoor (Pieter-Jan Blomme)",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-16"
+ },
  "pleymo": {
   "name": "Pleymo",
   "id": "71280101-265e-48ad-a1b4-983f386ef2e8",
@@ -8323,6 +8466,29 @@
   "tags": [],
   "checkedAt": "2026-10-26"
  },
+ "pretty sick": {
+  "name": "Pretty Sick",
+  "id": "d365ffda-2c35-4d8f-8a41-34093d3cd839",
+  "tags": [
+   {
+    "name": "punk",
+    "count": 1
+   },
+   {
+    "name": "grunge",
+    "count": 1
+   },
+   {
+    "name": "indie rock",
+    "count": 1
+   },
+   {
+    "name": "post punk",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-16"
+ },
  "prima queen": {
   "name": "Prima Queen",
   "id": "2e1c52f0-71c4-47fe-a1a4-fc025b083672",
@@ -8472,6 +8638,12 @@
   "tags": [],
   "checkedAt": "2026-11-10"
  },
+ "queer tribes": {
+  "name": "QUEER TRIBES",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-16"
+ },
  "rachel chinouriri": {
   "name": "Rachel Chinouriri",
   "id": "bb2b7bbf-75e5-43f8-8a9f-7769ae7d832a",
@@ -8609,6 +8781,12 @@
    }
   ],
   "checkedAt": "2026-10-26"
+ },
+ "report en cours joobieseaz belljars": {
+  "name": "REPORT EN COURS ❌ Joobieseaz Belljars",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-16"
  },
  "reporte symptom episode 1": {
   "name": "[reporté] Symptom : Episode 1",
@@ -9064,6 +9242,12 @@
   "tags": [],
   "checkedAt": "2026-10-26"
  },
+ "setting whitney johnson lia kohl macie ste": {
+  "name": "Setting & Whitney Johnson, Lia Kohl , Macie Ste",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-16"
+ },
  "sex mask": {
   "name": "Sex Mask",
   "id": "ce890917-f15b-4158-bce2-8b061451d43a",
@@ -9229,6 +9413,17 @@
   "id": "564c804e-4585-4a87-b4c6-7f51a3f1fd8b",
   "tags": [],
   "checkedAt": "2026-12-05"
+ },
+ "skald": {
+  "name": "SKÀLD",
+  "id": "e4b3876d-549a-4b53-bc5e-b3b87bf2d778",
+  "tags": [
+   {
+    "name": "pagan folk",
+    "count": 3
+   }
+  ],
+  "checkedAt": "2026-12-16"
  },
  "skinshape": {
   "name": "Skinshape",
@@ -9399,6 +9594,12 @@
    }
   ],
   "checkedAt": "2026-11-26"
+ },
+ "some flies rest": {
+  "name": "Some Flies Rest",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-16"
  },
  "sonic city 2026": {
   "name": "Sonic City 2026",
@@ -11267,6 +11468,12 @@
   "tags": [],
   "checkedAt": "2026-11-25"
  },
+ "underscore presents tba": {
+  "name": "Underscore_ Presents: TBA",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-16"
+ },
  "underscores": {
   "name": "underscores",
   "id": "ab1a3f85-e0ea-470a-af5c-175447ae774c",
@@ -11839,7 +12046,7 @@
   "name": "Ziggy Alberts",
   "id": "413ca455-cdc1-4188-8cac-70f7e6c72394",
   "tags": [],
-  "checkedAt": "2026-11-16"
+  "checkedAt": "2026-12-16"
  },
  "zimmer90": {
   "name": "Zimmer90",
@@ -11879,6 +12086,12 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-12-14"
+ },
+ "zing circle session 4": {
+  "name": "ZING: circle session #4",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-16"
  },
  "zoh amba": {
   "name": "Zoh Amba",
