@@ -1065,7 +1065,7 @@
   "name": "BLACK SATURDAY XIV • alt NYE • DΛЯK𐕣80s𐕣PΛЯ𐕣Y",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-17"
+  "checkedAt": "2026-12-17"
  },
  "black veil brides": {
   "name": "Black Veil Brides",
@@ -1843,6 +1843,12 @@
   "tags": [],
   "checkedAt": "2026-11-25"
  },
+ "cloudie": {
+  "name": "Cloudie",
+  "id": "7752a637-285a-4790-a66a-dc342fd02fea",
+  "tags": [],
+  "checkedAt": "2026-12-17"
+ },
  "cluster gent 2026": {
   "name": "CLUSTER GENT 2026",
   "id": null,
@@ -2292,7 +2298,7 @@
   "name": "Dewaere DALAÏDRAMA",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-17"
+  "checkedAt": "2026-12-17"
  },
  "dez mona": {
   "name": "Dez Mona",
@@ -3498,6 +3504,17 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-11-25"
+ },
+ "genital shame": {
+  "name": "Genital Shame",
+  "id": "3ed2f8a1-e7a2-4f39-963c-a6bd7dbabb9e",
+  "tags": [
+   {
+    "name": "black metal",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-17"
  },
  "get well soon": {
   "name": "GET WELL SOON",
@@ -6113,6 +6130,12 @@
   "tags": [],
   "checkedAt": "2026-10-26"
  },
+ "les inouis du printemps de bourges": {
+  "name": "Les iNOUïS du Printemps de Bourges",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-17"
+ },
  "les lapins electriques": {
   "name": "Les Lapins Electriques",
   "id": null,
@@ -6219,6 +6242,12 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-12-01"
+ },
+ "linton": {
+  "name": "Linton",
+  "id": "46e93d6c-9029-41f6-8873-f42c1c361135",
+  "tags": [],
+  "checkedAt": "2026-12-17"
  },
  "listening session divee presents little miss lost": {
   "name": "Listening Session: Divee presents 'Little Miss Lost'",
@@ -9664,6 +9693,29 @@
   ],
   "checkedAt": "2026-11-26"
  },
+ "solex": {
+  "name": "Solex",
+  "id": "e064f6f6-76a8-4efe-a94b-09bec8942347",
+  "tags": [
+   {
+    "name": "dutch",
+    "count": 1
+   },
+   {
+    "name": "european",
+    "count": 1
+   },
+   {
+    "name": "indietronica",
+    "count": 1
+   },
+   {
+    "name": "sampledelia",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-17"
+ },
  "some flies rest": {
   "name": "Some Flies Rest",
   "id": null,
@@ -10267,7 +10319,7 @@
   "name": "The Big Star Quintet",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-17"
+  "checkedAt": "2026-12-17"
  },
  "the black dahlia murder": {
   "name": "The Black Dahlia Murder",
@@ -11415,7 +11467,7 @@
   "name": "Ugly",
   "id": "bfc1304c-b6e1-43ec-b952-a643732b5c8e",
   "tags": [],
-  "checkedAt": "2026-10-26"
+  "checkedAt": "2026-12-17"
  },
  "ulrikes dream": {
   "name": "Ulrikes Dream",
