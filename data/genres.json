@@ -281,7 +281,7 @@
   "name": "Afterwork : Jonathan Personne",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-18"
+  "checkedAt": "2026-12-18"
  },
  "afterwork them flying monkeys": {
   "name": "Afterwork : Them Flying Monkeys",
@@ -299,7 +299,7 @@
   "name": "Afterwork : World News",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-18"
+  "checkedAt": "2026-12-18"
  },
  "against the current": {
   "name": "Against The Current",
@@ -563,7 +563,7 @@
   "name": "Andrew Claes (Stuff.) & Hermesensemble: Cymatics 2.0",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-18"
+  "checkedAt": "2026-12-18"
  },
  "anfisa letyago": {
   "name": "Anfisa Letyago",
@@ -715,6 +715,12 @@
   "tags": [],
   "checkedAt": "2026-10-26"
  },
+ "atum nophi": {
+  "name": "Atum Nophi",
+  "id": "274c126f-f583-4349-a768-b342f1109b2c",
+  "tags": [],
+  "checkedAt": "2026-12-18"
+ },
  "aupinard": {
   "name": "aupinard",
   "id": "12aa25fe-995e-405d-87ad-bf699a99d304",
@@ -817,6 +823,12 @@
   "tags": [],
   "checkedAt": "2026-10-27"
  },
+ "babydaiz": {
+  "name": "BabyDaiz",
+  "id": "7d963ee0-1272-43ae-8dca-e367ba6d533a",
+  "tags": [],
+  "checkedAt": "2026-12-18"
+ },
  "bai kamara jr": {
   "name": "Bai Kamara Jr",
   "id": "473c8daa-2b75-4b2b-8269-60eace3a3d04",
@@ -903,6 +915,12 @@
   ],
   "checkedAt": "2026-10-26"
  },
+ "bauke meersman": {
+  "name": "Bauke Meersman",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-18"
+ },
  "beast in black": {
   "name": "Beast in Black",
   "id": "bba23ba3-5f01-4b19-b57b-8ce3230573de",
@@ -936,7 +954,7 @@
   "name": "Bedouine",
   "id": "a3bc4e59-18bd-4936-b605-2b01e33a6da9",
   "tags": [],
-  "checkedAt": "2026-11-18"
+  "checkedAt": "2026-12-18"
  },
  "beesau": {
   "name": "Béesau",
@@ -1545,7 +1563,7 @@
   "name": "Cappella Mariana: Metamorfosi, Dialogue Des Voix",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-18"
+  "checkedAt": "2026-12-18"
  },
  "carolina deslandes": {
   "name": "Carolina Deslandes",
@@ -1909,6 +1927,12 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-10-26"
+ },
+ "corsano zimmermann": {
+  "name": "Corsano/Zimmermann",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-18"
  },
  "corto alto": {
   "name": "corto.alto",
@@ -2906,7 +2930,7 @@
   "name": "Enjoy The Game",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-18"
+  "checkedAt": "2026-12-18"
  },
  "enter shikari": {
   "name": "Enter Shikari",
@@ -3233,6 +3257,12 @@
   "tags": [],
   "checkedAt": "2026-11-25"
  },
+ "fils du hip hop": {
+  "name": "FILS DU HIP-HOP",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-18"
+ },
  "finale humo s rock rally 2026": {
   "name": "Finale Humo's Rock Rally 2026",
   "id": null,
@@ -3249,7 +3279,7 @@
   "name": "Fireplace",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-18"
+  "checkedAt": "2026-12-18"
  },
  "fixkes": {
   "name": "FIXKES",
@@ -5131,6 +5161,12 @@
   "tags": [],
   "checkedAt": "2026-11-25"
  },
+ "joobieseaz vivienne": {
+  "name": "Joobieseaz Vivienne",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-18"
+ },
  "jose gonzalez": {
   "name": "JOSÉ GONZÁLEZ",
   "id": "cd8c5019-5d75-4d5c-bc28-e1e26a7dd5c8",
@@ -5798,10 +5834,27 @@
   "checkedAt": "2026-10-26"
  },
  "l entourloop": {
-  "name": "L' Entourloop",
-  "id": null,
-  "tags": [],
-  "checkedAt": "2026-11-18"
+  "name": "L'Entourloop",
+  "id": "2b705925-4522-4193-a229-0d10a501b1d9",
+  "tags": [
+   {
+    "name": "electronic",
+    "count": 2
+   },
+   {
+    "name": "hip hop",
+    "count": 1
+   },
+   {
+    "name": "reggae",
+    "count": 1
+   },
+   {
+    "name": "instrumental hip hop",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-18"
  },
  "la jungle": {
   "name": "La Jungle",
@@ -6900,7 +6953,7 @@
   "name": "MATHLOVSKY",
   "id": "78d54669-3bb2-4ef9-aa1b-66f34ceeb91c",
   "tags": [],
-  "checkedAt": "2026-11-18"
+  "checkedAt": "2026-12-18"
  },
  "matinee anacronia haydn in the cracks": {
   "name": "Matinee: Anacronia: Haydn In The Cracks",
@@ -7268,6 +7321,12 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-11-25"
+ },
+ "monokate": {
+  "name": "Monokate",
+  "id": "9965ae21-371a-49d3-87b1-c47320feae3b",
+  "tags": [],
+  "checkedAt": "2026-12-18"
  },
  "monolithe noir": {
   "name": "Monolithe Noir",
@@ -10251,6 +10310,12 @@
   ],
   "checkedAt": "2026-10-26"
  },
+ "termal raison": {
+  "name": "Termal Raison",
+  "id": "336f0c05-9fe4-4758-afbb-b0f7ca542b40",
+  "tags": [],
+  "checkedAt": "2026-12-18"
+ },
  "the atomic sessions live": {
   "name": "The Atomic Sessions Live",
   "id": null,
@@ -11155,7 +11220,7 @@
   "name": "The Yummy Mouths",
   "id": "9b32dfb9-b1d1-43ff-861a-1c46f37df421",
   "tags": [],
-  "checkedAt": "2026-11-18"
+  "checkedAt": "2026-12-18"
  },
  "this is the omen": {
   "name": "This Is The Omen",
@@ -11404,7 +11469,7 @@
   "name": "TumbleJack",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-18"
+  "checkedAt": "2026-12-18"
  },
  "turbo minus": {
   "name": "Turbo Minus",
@@ -11660,6 +11725,12 @@
    }
   ],
   "checkedAt": "2026-12-03"
+ },
+ "urban360": {
+  "name": "URBAN360",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-18"
  },
  "uuhai": {
   "name": "Uuhai",
@@ -12136,6 +12207,12 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-10-26"
+ },
+ "yugen blakrok youniss petite noir": {
+  "name": "Yugen Blakrok / Youniss & Petite Noir",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-18"
  },
  "yuston xiii": {
   "name": "YUSTON XIII",
