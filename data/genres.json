@@ -224,6 +224,25 @@
   "tags": [],
   "checkedAt": "2026-12-09"
  },
+ "adult": {
+  "name": "ADULT.",
+  "id": "ee4833d6-d338-4977-8842-85530515d0fa",
+  "tags": [
+   {
+    "name": "electropunk",
+    "count": 2
+   },
+   {
+    "name": "electroclash",
+    "count": 1
+   },
+   {
+    "name": "synth-pop",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-19"
+ },
  "adult dvd": {
   "name": "Adult DVD",
   "id": "3daddca6-34a3-47b1-91a5-a1bff99c98dc",
@@ -709,6 +728,12 @@
   "tags": [],
   "checkedAt": "2026-11-21"
  },
+ "asian persuasian community day": {
+  "name": "Asian Persuasian: Community Day",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-19"
+ },
  "asian persuasion": {
   "name": "Asian Persuasion",
   "id": null,
@@ -915,6 +940,12 @@
   ],
   "checkedAt": "2026-10-26"
  },
+ "baskets paillettes": {
+  "name": "Baskets paillettes",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-19"
+ },
  "bauke meersman": {
   "name": "Bauke Meersman",
   "id": null,
@@ -1062,7 +1093,7 @@
   "name": "Bl!ndman [drums]: Fractals",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-18"
+  "checkedAt": "2026-12-19"
  },
  "black box revelation": {
   "name": "Black Box Revelation",
@@ -1854,6 +1885,12 @@
    }
   ],
   "checkedAt": "2026-12-01"
+ },
+ "clement kasili band": {
+  "name": "Clément Kasili Band",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-19"
  },
  "clinton fearon chante the gladiators": {
   "name": "Clinton Fearon chante The Gladiators",
@@ -3042,6 +3079,12 @@
    }
   ],
   "checkedAt": "2026-10-26"
+ },
+ "euphoria katarsis": {
+  "name": "EUphoria: Katarsis",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-19"
  },
  "eva": {
   "name": "Eva",
@@ -4486,6 +4529,12 @@
   ],
   "checkedAt": "2026-10-26"
  },
+ "ile de garde bluerailroads": {
+  "name": "Ile de Garde BLUERAILROADS",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-19"
+ },
  "imminence": {
   "name": "Imminence",
   "id": "431ed486-4606-485a-b11d-f05feb860257",
@@ -5287,7 +5336,7 @@
   "name": "Judy Vendredi",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-05"
+  "checkedAt": "2026-12-19"
  },
  "julia wolf": {
   "name": "Julia Wolf",
@@ -5652,7 +5701,7 @@
   "name": "Klassiek met De Keere: Happy Birthday Philip Glass!",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-19"
+  "checkedAt": "2026-12-19"
  },
  "klassiek met de keere hollywood here we come kl": {
   "name": "Klassiek met De Keere: Hollywood, here we come! Kl",
@@ -5676,7 +5725,7 @@
   "name": "Klassiek met De Keere: Van Beethoven 200!",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-19"
+  "checkedAt": "2026-12-19"
  },
  "knives": {
   "name": "Knives",
@@ -6302,6 +6351,12 @@
   "tags": [],
   "checkedAt": "2026-12-17"
  },
+ "listening session aili orson present care wa doko": {
+  "name": "Listening Session: Aili & Orson present Care Wa Doko",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-19"
+ },
  "listening session divee presents little miss lost": {
   "name": "Listening Session: Divee presents 'Little Miss Lost'",
   "id": null,
@@ -6582,7 +6637,7 @@
   "name": "MADELEINE",
   "id": "21e44762-8838-4bf2-af30-72ff955f261c",
   "tags": [],
-  "checkedAt": "2026-11-19"
+  "checkedAt": "2026-12-19"
  },
  "madison mcferrin": {
   "name": "Madison McFerrin",
@@ -6959,7 +7014,7 @@
   "name": "Matinee: Anacronia: Haydn In The Cracks",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-19"
+  "checkedAt": "2026-12-19"
  },
  "matinee bela bartok hertog blauwbaards burcht": {
   "name": "Matinee Béla Bartók - Hertog Blauwbaards Burcht",
@@ -7615,7 +7670,7 @@
   "name": "NEMØ ENSEMBLE: POOL OF SOUND (eerste voorstelling, 18u30)",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-19"
+  "checkedAt": "2026-12-19"
  },
  "nem ensemble pool of sound tweede voorstelling": {
   "name": "NEMØ ENSEMBLE: POOL OF SOUND (tweede voorstelling)",
@@ -7627,7 +7682,7 @@
   "name": "NEMØ ENSEMBLE: POOL OF SOUND (tweede voorstelling, 20u30)",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-19"
+  "checkedAt": "2026-12-19"
  },
  "neptune": {
   "name": "Neptune",
@@ -7750,6 +7805,12 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-12-16"
+ },
+ "nord noir desertgirlz": {
+  "name": "Nord//Noir DeserTGirlz",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-19"
  },
  "northlane": {
   "name": "Northlane",
@@ -7879,6 +7940,12 @@
    }
   ],
   "checkedAt": "2026-10-26"
+ },
+ "oddism deule": {
+  "name": "Oddism Deûle",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-19"
  },
  "offo vrae": {
   "name": "Offo Vrae",
@@ -9405,6 +9472,12 @@
   "tags": [],
   "checkedAt": "2026-12-16"
  },
+ "setting whitney johnson lia kohl macie stew": {
+  "name": "Setting & Whitney Johnson, Lia Kohl, Macie Stew",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-19"
+ },
  "sex mask": {
   "name": "Sex Mask",
   "id": "ce890917-f15b-4158-bce2-8b061451d43a",
@@ -9950,6 +10023,12 @@
    }
   ],
   "checkedAt": "2026-11-13"
+ },
+ "stuck up": {
+  "name": "Stuck Up",
+  "id": "1f3a2904-21b6-410f-a5fa-3c5da1e2b14c",
+  "tags": [],
+  "checkedAt": "2026-12-19"
  },
  "sub rosa label night": {
   "name": "Sub Rosa Label Night",
@@ -11862,7 +11941,7 @@
   "name": "Vlaams Radiokoor & Nadar Ensemble: Polyphonies & Voiceless Mass",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-18"
+  "checkedAt": "2026-12-19"
  },
  "voila": {
   "name": "VOILÀ",
@@ -12184,6 +12263,12 @@
   "id": "9c9a7d26-8598-481e-a3aa-a51c6be8f0ac",
   "tags": [],
   "checkedAt": "2026-12-16"
+ },
+ "ymnk yotomic": {
+  "name": "YMNK Yotomic",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-19"
  },
  "yndling": {
   "name": "Yndling",
