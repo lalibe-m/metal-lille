@@ -578,6 +578,45 @@
   ],
   "checkedAt": "2026-10-26"
  },
+ "anatole muster": {
+  "name": "Anatole Muster",
+  "id": "dbccc613-2748-4bfa-ae4d-6cd6d77e62cb",
+  "tags": [
+   {
+    "name": "instrumental",
+    "count": 1
+   },
+   {
+    "name": "lo-fi",
+    "count": 1
+   },
+   {
+    "name": "instrumental hip hop",
+    "count": 1
+   },
+   {
+    "name": "lo-fi hip hop",
+    "count": 1
+   },
+   {
+    "name": "boom bap",
+    "count": 1
+   },
+   {
+    "name": "hip hop",
+    "count": 1
+   },
+   {
+    "name": "chillwave",
+    "count": 1
+   },
+   {
+    "name": "downtempo",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-20"
+ },
  "andrew claes stuff hermesensemble cymatics 2 0": {
   "name": "Andrew Claes (Stuff.) & Hermesensemble: Cymatics 2.0",
   "id": null,
@@ -5750,7 +5789,7 @@
   "name": "KNIVES + L.A.SAGNE",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-19"
+  "checkedAt": "2026-12-20"
  },
  "koala disco": {
   "name": "Koala Disco",
@@ -8256,7 +8295,7 @@
   "name": "Panteros666 live 100% Eurotrance",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-20"
+  "checkedAt": "2026-12-20"
  },
  "paolo": {
   "name": "Paolo.",
