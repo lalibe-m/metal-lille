@@ -903,7 +903,7 @@
   "name": "Balik",
   "id": "4de3ed1a-0100-476e-ac7d-2765c3bc2fb6",
   "tags": [],
-  "checkedAt": "2026-11-20"
+  "checkedAt": "2026-12-21"
  },
  "bamby": {
   "name": "BAMBY",
@@ -1308,6 +1308,12 @@
   "id": "194c412e-a454-469d-a40f-82f658061506",
   "tags": [],
   "checkedAt": "2026-11-25"
+ },
+ "body shop": {
+  "name": "Body Shop",
+  "id": "9c7fdec1-3e46-4fff-8c60-85a1f6de49c7",
+  "tags": [],
+  "checkedAt": "2026-12-21"
  },
  "bon entendeur": {
   "name": "Bon Entendeur",
@@ -3449,7 +3455,7 @@
   "name": "Fragile + Adieu Soleil",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-20"
+  "checkedAt": "2026-12-21"
  },
  "frances soen": {
   "name": "Frances Soen",

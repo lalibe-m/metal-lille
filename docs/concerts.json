@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T10:14:25.600Z",
+  "updatedAt": "2026-12-21T11:54:50.385Z",
   "sources": [
     {
       "id": "concerts-metal",
@@ -48,7 +48,7 @@
       "id": "magasin-4",
       "label": "Magasin 4",
       "ok": true,
-      "count": 13
+      "count": 14
     },
     {
       "id": "botanique",
@@ -72,7 +72,7 @@
       "id": "kinky-star",
       "label": "Kinky Star",
       "ok": true,
-      "count": 26
+      "count": 25
     },
     {
       "id": "rockerill",
@@ -82,46 +82,6 @@
     }
   ],
   "events": [
-    {
-      "id": "2026-12-20-kinky-star-kinky-star-christmass-extravaganza",
-      "date": "2026-12-20",
-      "time": "21:00",
-      "artist": "KINKY STAR CHRISTMASS EXTRAVAGANZA",
-      "support": [],
-      "venue": "Kinky Star",
-      "city": "Gent",
-      "country": "BE",
-      "genre": "Hardcore / Industrial / Rave / Reggae / Rock / World / Comedy / Punk / Wave / Electronic / Experimental / Hip Hop / Metal / Folk / Pop / Psychedelic",
-      "family": "Core / Hardcore",
-      "price": "Gratuit",
-      "status": "onsale",
-      "ticketUrl": "https://www.kinkystar.com/nl/events/2026-12-20-kinky-star-christmass-extravaganza",
-      "sourceUrl": "https://www.kinkystar.com/nl/events/2026-12-20-kinky-star-christmass-extravaganza",
-      "sources": [
-        "kinky-star"
-      ]
-    },
-    {
-      "id": "2026-12-20-high-voltage-the-ladyboys",
-      "date": "2026-12-20",
-      "time": null,
-      "artist": "The Ladyboys",
-      "support": [
-        "Brothers In Pain"
-      ],
-      "venue": "High Voltage",
-      "city": "Lille",
-      "country": "FR",
-      "genre": "Glam Rock",
-      "family": "Hard rock",
-      "price": null,
-      "status": "unknown",
-      "ticketUrl": null,
-      "sourceUrl": "https://www.concerts-metal.com/concert_-_The_Ladyboys___Brothers_in_Pain-290559.html",
-      "sources": [
-        "concerts-metal"
-      ]
-    },
     {
       "id": "2026-12-28-high-voltage-no-self",
       "date": "2026-12-28",
@@ -278,7 +238,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Blues / Classical / Downtempo / Ambient / Gentse Feesten / JonGeduld / Plan.K / Jazz / Hardcore / Industrial / Rave / Reggae / Rock / World / Comedy / Punk / Wave / Electronic / Experimental / Hip Hop / Metal / Folk / Pop / Psychedelic",
+      "genre": "Blues / Classical / Downtempo / Ambient / Hardcore / Industrial / World / Gentse Feesten / JonGeduld / Plan.K / Rave / Comedy / Jazz / Reggae / Rock / Punk / Wave / Electronic / Experimental / Hip Hop / Metal / Folk / Pop / Psychedelic",
       "family": "Core / Hardcore",
       "price": "Gratuit",
       "status": "onsale",
@@ -674,7 +634,7 @@
       "family": "Core / Hardcore",
       "price": "12 €",
       "status": "onsale",
-      "ticketUrl": "https://www.rockerill.com/agenda/hell-is-here-stuck-up-this-is-not-yours-fractures-54033/",
+      "ticketUrl": "https://shop.utick.net/?pos=ROCKERILL&module=CATALOGUE",
       "sourceUrl": "https://www.rockerill.com/agenda/hell-is-here-stuck-up-this-is-not-yours-fractures-54033/",
       "sources": [
         "rockerill"
