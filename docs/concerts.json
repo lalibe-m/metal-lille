@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:42:17.257Z",
+  "updatedAt": "2026-12-23T11:33:04.956Z",
   "sources": [
     {
       "id": "concerts-metal",
@@ -48,7 +48,7 @@
       "id": "magasin-4",
       "label": "Magasin 4",
       "ok": true,
-      "count": 15
+      "count": 16
     },
     {
       "id": "botanique",
@@ -59,9 +59,8 @@
     {
       "id": "vk-concerts",
       "label": "VK Concerts",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 20
     },
     {
       "id": "wilde-westen",

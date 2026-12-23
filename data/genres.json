@@ -1233,6 +1233,12 @@
   ],
   "checkedAt": "2026-10-26"
  },
+ "blackblined": {
+  "name": "BLACKBLINED",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-23"
+ },
  "blanco teta": {
   "name": "Blanco Teta",
   "id": "60e392c0-83b0-44a9-af5e-25645b0ecce9",
@@ -4065,6 +4071,12 @@
   "tags": [],
   "checkedAt": "2026-11-25"
  },
+ "gustave brass band": {
+  "name": "Gustave Brass Band",
+  "id": "d744ece9-5a68-4995-941e-89a6d62b52ab",
+  "tags": [],
+  "checkedAt": "2026-12-23"
+ },
  "guy2bezbar drb safoi 2": {
   "name": "GUY2BEZBAR + DRB + SAFOI 2",
   "id": null,
@@ -4775,6 +4787,37 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-11-25"
+ },
+ "iron lung": {
+  "name": "Iron Lung",
+  "id": "6a757154-73e1-4981-9185-c180827fa527",
+  "tags": [
+   {
+    "name": "powerviolence",
+    "count": 3
+   },
+   {
+    "name": "grindcore",
+    "count": 2
+   },
+   {
+    "name": "_edit",
+    "count": 1
+   },
+   {
+    "name": "united states",
+    "count": 1
+   },
+   {
+    "name": "sludge metal",
+    "count": 0
+   },
+   {
+    "name": "hardcore punk",
+    "count": 0
+   }
+  ],
+  "checkedAt": "2026-12-23"
  },
  "isaac delusion": {
   "name": "ISAAC DELUSION",
@@ -6025,6 +6068,12 @@
   ],
   "checkedAt": "2026-10-26"
  },
+ "la mentalite x musala": {
+  "name": "La Mentalité x Musala",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-23"
+ },
  "la priest": {
   "name": "LA PRIEST",
   "id": "576136d1-4733-4d98-8292-a7a3c4cffb83",
@@ -6333,6 +6382,45 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-11-28"
+ },
+ "les louanges": {
+  "name": "Les Louanges",
+  "id": "4a0df664-106c-4218-b9fd-99e6078e45bf",
+  "tags": [
+   {
+    "name": "indie pop",
+    "count": 2
+   },
+   {
+    "name": "pop",
+    "count": 1
+   },
+   {
+    "name": "jazz",
+    "count": 1
+   },
+   {
+    "name": "hip hop",
+    "count": 1
+   },
+   {
+    "name": "indie rock",
+    "count": 1
+   },
+   {
+    "name": "alternative",
+    "count": 1
+   },
+   {
+    "name": "electropop",
+    "count": 1
+   },
+   {
+    "name": "r&b",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-23"
  },
  "les tetes de l art": {
   "name": "Les têtes de l'art",
@@ -11439,7 +11527,7 @@
   "name": "THYLACINE + CÉCILE LACHARME",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-23"
+  "checkedAt": "2026-12-23"
  },
  "tiger rodeo": {
   "name": "Tiger Rodeo",
