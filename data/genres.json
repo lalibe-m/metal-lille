@@ -2949,6 +2949,45 @@
   ],
   "checkedAt": "2026-10-26"
  },
+ "elder": {
+  "name": "Elder",
+  "id": "a92e181b-9d97-4442-8af2-a8967284c974",
+  "tags": [
+   {
+    "name": "stoner metal",
+    "count": 9
+   },
+   {
+    "name": "heavy psych",
+    "count": 6
+   },
+   {
+    "name": "stoner rock",
+    "count": 4
+   },
+   {
+    "name": "doom metal",
+    "count": 4
+   },
+   {
+    "name": "metal",
+    "count": 2
+   },
+   {
+    "name": "rock",
+    "count": 1
+   },
+   {
+    "name": "progressive rock",
+    "count": 1
+   },
+   {
+    "name": "psychedelic rock",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-24"
+ },
  "elia rose": {
   "name": "Elia Rose",
   "id": "334e6b6d-1e7b-4f48-85c1-6a1f100c1047",
@@ -4277,7 +4316,7 @@
   "name": "Hendrik Lasure",
   "id": "7ead3f2a-03f1-47cb-840f-53be2c30556d",
   "tags": [],
-  "checkedAt": "2026-11-24"
+  "checkedAt": "2026-12-24"
  },
  "hendrik lasure presenteert de val": {
   "name": "Hendrik Lasure presenteert De Val",
@@ -10218,7 +10257,7 @@
   "name": "Sulaf",
   "id": "2fbfc069-acb9-4c5a-ac86-6e8a890d922b",
   "tags": [],
-  "checkedAt": "2026-11-24"
+  "checkedAt": "2026-12-24"
  },
  "suma": {
   "name": "Suma",
