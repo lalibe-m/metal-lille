@@ -570,7 +570,7 @@
   "name": "An evening with Avishai Cohen",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-25"
+  "checkedAt": "2026-12-25"
  },
  "anacronia haydn in the cracks": {
   "name": "Anacronia: Haydn In The Cracks",
@@ -1809,7 +1809,7 @@
   "name": "CHILLY GONZALES / LA RUMEUR",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-25"
+  "checkedAt": "2026-12-25"
  },
  "chloe slater": {
   "name": "Chloe Slater",
@@ -2393,7 +2393,7 @@
   "name": "De Zwaarste Band",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-25"
+  "checkedAt": "2026-12-25"
  },
  "deaf kids": {
   "name": "Deaf Kids",
@@ -3475,7 +3475,7 @@
   "name": "FLORA FISHBACH",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-25"
+  "checkedAt": "2026-12-25"
  },
  "florent marchet": {
   "name": "FLORENT MARCHET",
@@ -3992,7 +3992,7 @@
   "name": "Graveyard & Blues Pills",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-25"
+  "checkedAt": "2026-12-25"
  },
  "greek": {
   "name": "greek",
@@ -5805,6 +5805,12 @@
   ],
   "checkedAt": "2026-12-16"
  },
+ "khateym": {
+  "name": "Khateÿm",
+  "id": "8faf5994-6e68-4c13-833b-108eb20295e6",
+  "tags": [],
+  "checkedAt": "2026-12-25"
+ },
  "kick off 2026 dj contest": {
   "name": "Kick-Off 2026 : DJ CONTEST",
   "id": null,
@@ -6117,7 +6123,7 @@
   "name": "LA PRIEST",
   "id": "576136d1-4733-4d98-8292-a7a3c4cffb83",
   "tags": [],
-  "checkedAt": "2026-11-25"
+  "checkedAt": "2026-12-25"
  },
  "la rue ketanou": {
   "name": "LA RUE KETANOU",
@@ -6525,7 +6531,7 @@
   "name": "LEWIS OFMAN",
   "id": "f0963a9e-0250-4c97-a26f-e6915034fc9d",
   "tags": [],
-  "checkedAt": "2026-11-25"
+  "checkedAt": "2026-12-25"
  },
  "lezard": {
   "name": "Lézard",
@@ -6709,7 +6715,7 @@
   "name": "LOS BITCHOS & Friends + SINKANE",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-25"
+  "checkedAt": "2026-12-25"
  },
  "los piranas": {
   "name": "Los Piranas",
@@ -7330,7 +7336,7 @@
   "name": "Me Gusta Tu",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-25"
+  "checkedAt": "2026-12-25"
  },
  "medium build": {
   "name": "Medium Build",
@@ -7630,7 +7636,7 @@
   "name": "Morgan",
   "id": "6dff0382-de9d-4695-b221-5eac7b3c5ef5",
   "tags": [],
-  "checkedAt": "2026-11-25"
+  "checkedAt": "2026-12-25"
  },
  "mormor": {
   "name": "MorMor",
@@ -8230,6 +8236,12 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-10-26"
+ },
+ "open breaking france": {
+  "name": "Open Breaking France",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-25"
  },
  "opus kink": {
   "name": "Opus Kink",
@@ -9266,7 +9278,7 @@
   "name": "Rewilding",
   "id": "e3bfa21c-0d42-45bb-8404-148a8ac1d33e",
   "tags": [],
-  "checkedAt": "2026-11-25"
+  "checkedAt": "2026-12-25"
  },
  "rhapsody of fire": {
   "name": "Rhapsody Of Fire",
@@ -11631,7 +11643,7 @@
   "name": "Tom Frager",
   "id": "74a48e30-37f9-40fb-a30f-116c83f1e773",
   "tags": [],
-  "checkedAt": "2026-11-24"
+  "checkedAt": "2026-12-25"
  },
  "tommigun": {
   "name": "Tommigun",
@@ -11900,7 +11912,7 @@
   "name": "Ultrasunn",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-25"
+  "checkedAt": "2026-12-25"
  },
  "uncle acid the deadbeats": {
   "name": "Uncle Acid & The Deadbeats",
@@ -12197,7 +12209,7 @@
   "name": "W-fesdt 2: Didt komdt niedt op dteevee.",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-25"
+  "checkedAt": "2026-12-25"
  },
  "wallace cleaver": {
   "name": "Wallace Cleaver",
@@ -12520,7 +12532,7 @@
   "name": "YUSTON XIII",
   "id": "2d0ee72f-8c7d-47e2-aaa8-80a710555e22",
   "tags": [],
-  "checkedAt": "2026-11-25"
+  "checkedAt": "2026-12-25"
  },
  "zelie": {
   "name": "Zélie",

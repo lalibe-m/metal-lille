@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:33:01.179Z",
+  "updatedAt": "2026-12-25T11:40:57.233Z",
   "sources": [
     {
       "id": "concerts-metal",
@@ -47,7 +47,7 @@
       "id": "magasin-4",
       "label": "Magasin 4",
       "ok": true,
-      "count": 17
+      "count": 18
     },
     {
       "id": "botanique",
@@ -460,27 +460,6 @@
       "sources": [
         "black-lab",
         "concerts-metal"
-      ]
-    },
-    {
-      "id": "2027-02-04-botanique-elder",
-      "date": "2027-02-04",
-      "time": null,
-      "artist": "Elder",
-      "support": [
-        "Temple Fang"
-      ],
-      "venue": "Botanique",
-      "city": "Bruxelles",
-      "country": "BE",
-      "genre": "Stoner metal",
-      "family": "Doom / Stoner",
-      "price": null,
-      "status": "onsale",
-      "ticketUrl": "https://botanique.be/fr/concert/elder-temple-fang-2027",
-      "sourceUrl": "https://botanique.be/fr/concert/elder-temple-fang-2027",
-      "sources": [
-        "botanique"
       ]
     },
     {
