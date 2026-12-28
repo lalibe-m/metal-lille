@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T11:17:22.723Z",
+  "updatedAt": "2026-12-28T13:16:29.408Z",
   "sources": [
     {
       "id": "concerts-metal",
@@ -48,7 +48,7 @@
       "id": "magasin-4",
       "label": "Magasin 4",
       "ok": true,
-      "count": 18
+      "count": 19
     },
     {
       "id": "botanique",
@@ -408,7 +408,7 @@
       "price": "15 €",
       "status": "onsale",
       "ticketUrl": "https://magasin4.stager.co/shop/default/events/111736233",
-      "sourceUrl": "https://www.magasin4.be/concerts/54143/2027-01-30/",
+      "sourceUrl": "https://magasin4.be/concerts/54143/2027-01-30/",
       "sources": [
         "magasin-4"
       ]
@@ -451,6 +451,27 @@
       "sourceUrl": "https://theblacklab.fr/agenda/the-black-dahlia-murder/",
       "sources": [
         "black-lab"
+      ]
+    },
+    {
+      "id": "2027-02-04-botanique-elder",
+      "date": "2027-02-04",
+      "time": null,
+      "artist": "Elder",
+      "support": [
+        "Temple Fang"
+      ],
+      "venue": "Botanique",
+      "city": "Bruxelles",
+      "country": "BE",
+      "genre": "Stoner metal",
+      "family": "Doom / Stoner",
+      "price": null,
+      "status": "onsale",
+      "ticketUrl": "https://botanique.be/fr/concert/elder-temple-fang-2027",
+      "sourceUrl": "https://botanique.be/fr/concert/elder-temple-fang-2027",
+      "sources": [
+        "botanique"
       ]
     },
     {
@@ -1163,7 +1184,7 @@
       "price": "15 €",
       "status": "onsale",
       "ticketUrl": "https://magasin4.stager.co/shop/default/events/111733451",
-      "sourceUrl": "https://www.magasin4.be/concerts/53995/2027-04-27/",
+      "sourceUrl": "https://magasin4.be/concerts/53995/2027-04-27/",
       "sources": [
         "magasin-4"
       ]
@@ -1402,7 +1423,7 @@
       "price": "15 €",
       "status": "onsale",
       "ticketUrl": "https://magasin4.stager.co/shop/default/events/111718028",
-      "sourceUrl": "https://www.magasin4.be/concerts/52877/2027-05-22/",
+      "sourceUrl": "https://magasin4.be/concerts/52877/2027-05-22/",
       "sources": [
         "magasin-4"
       ]
