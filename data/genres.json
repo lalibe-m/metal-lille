@@ -5982,6 +5982,45 @@
   "tags": [],
   "checkedAt": "2026-11-27"
  },
+ "krav boca": {
+  "name": "Krav Boca",
+  "id": "6dc0071c-0186-4f27-a234-fa5858774400",
+  "tags": [
+   {
+    "name": "punk",
+    "count": 4
+   },
+   {
+    "name": "political hip hop",
+    "count": 3
+   },
+   {
+    "name": "hip hop",
+    "count": 2
+   },
+   {
+    "name": "punk rap",
+    "count": 2
+   },
+   {
+    "name": "rap",
+    "count": 1
+   },
+   {
+    "name": "french",
+    "count": 1
+   },
+   {
+    "name": "greek",
+    "count": 1
+   },
+   {
+    "name": "antifa",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-29"
+ },
  "krullevaar": {
   "name": "Krullevaar",
   "id": null,
@@ -8022,6 +8061,12 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-11-21"
+ },
+ "nofx 40 years of fuckin up": {
+  "name": "Nofx : 40 Years Of Fuckin’ Up",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-29"
  },
  "noordkaap x de mens": {
   "name": "Noordkaap x De Mens",
@@ -12286,6 +12331,21 @@
    }
   ],
   "checkedAt": "2026-10-26"
+ },
+ "web": {
+  "name": "Web",
+  "id": "b1b88a20-0861-42ee-8497-55c4d3647e1e",
+  "tags": [
+   {
+    "name": "trance",
+    "count": 1
+   },
+   {
+    "name": "electronic",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-29"
  },
  "week van de belgische muziek belgian worldwide music night": {
   "name": "Week van de Belgische Muziek: Belgian Worldwide Music Night",
