@@ -2725,6 +2725,12 @@
   "tags": [],
   "checkedAt": "2026-10-26"
  },
+ "double warm up betizfest 2027 day 1": {
+  "name": "Double Warm-Up Betizfest 2027 – Day 1",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-30"
+ },
  "down to insanity": {
   "name": "Down To Insanity",
   "id": "46a8041e-7ff0-4faf-a635-c15f0b25b4bc",
@@ -3540,6 +3546,12 @@
   "id": "e132494a-9138-49b4-a64e-874974729ef1",
   "tags": [],
   "checkedAt": "2026-11-25"
+ },
+ "forever nu": {
+  "name": "Forever Nu!",
+  "id": null,
+  "tags": [],
+  "checkedAt": "2026-12-30"
  },
  "fragile adieu soleil": {
   "name": "Fragile + Adieu Soleil",
@@ -5904,6 +5916,37 @@
   "id": null,
   "tags": [],
   "checkedAt": "2026-12-19"
+ },
+ "klone": {
+  "name": "Klone",
+  "id": "60e2e955-b604-4fc4-bb9c-a200d0a1831b",
+  "tags": [
+   {
+    "name": "progressive metal",
+    "count": 3
+   },
+   {
+    "name": "metal",
+    "count": 2
+   },
+   {
+    "name": "death metal",
+    "count": 1
+   },
+   {
+    "name": "groove metal",
+    "count": 1
+   },
+   {
+    "name": "french",
+    "count": 0
+   },
+   {
+    "name": "french metal",
+    "count": 0
+   }
+  ],
+  "checkedAt": "2026-12-30"
  },
  "knives": {
   "name": "Knives",
@@ -10529,10 +10572,10 @@
   "checkedAt": "2026-11-20"
  },
  "symptom episode 1": {
-  "name": "Symptom : Episode 1",
+  "name": "Symptom : Épisode 1",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-02"
+  "checkedAt": "2026-12-30"
  },
  "takfarinas": {
   "name": "TAKFARINAS",
