@@ -2785,7 +2785,7 @@
   "name": "DRESSED LIKE BOYS + FLORA HIBBERD",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-30"
+  "checkedAt": "2026-12-31"
  },
  "drumsound": {
   "name": "Drumsound",
@@ -8481,7 +8481,7 @@
   "name": "OSEES with Brigid Dawson + DMBQ",
   "id": null,
   "tags": [],
-  "checkedAt": "2026-11-28"
+  "checkedAt": "2026-12-31"
  },
  "other lives": {
   "name": "Other Lives",
@@ -9360,7 +9360,7 @@
   "name": "Revnoir",
   "id": "553331a9-fcac-47c0-8299-62cbbca5b521",
   "tags": [],
-  "checkedAt": "2026-11-26"
+  "checkedAt": "2026-12-31"
  },
  "rewilding": {
   "name": "Rewilding",
@@ -10711,6 +10711,41 @@
   "id": "336f0c05-9fe4-4758-afbb-b0f7ca542b40",
   "tags": [],
   "checkedAt": "2026-12-18"
+ },
+ "the amity affliction": {
+  "name": "The Amity Affliction",
+  "id": "0bfb9d2b-e732-4f28-b2fe-e1d3db9665f1",
+  "tags": [
+   {
+    "name": "post-hardcore",
+    "count": 4
+   },
+   {
+    "name": "emocore",
+    "count": 2
+   },
+   {
+    "name": "metalcore",
+    "count": 1
+   },
+   {
+    "name": "emo",
+    "count": 1
+   },
+   {
+    "name": "screamo",
+    "count": 1
+   },
+   {
+    "name": "melodic hardcore",
+    "count": 1
+   },
+   {
+    "name": "melodic metalcore",
+    "count": 1
+   }
+  ],
+  "checkedAt": "2026-12-31"
  },
  "the atomic sessions live": {
   "name": "The Atomic Sessions Live",

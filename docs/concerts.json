@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:59:25.955Z",
+  "updatedAt": "2026-12-31T12:26:38.457Z",
   "sources": [
     {
       "id": "concerts-metal",
@@ -59,9 +59,8 @@
     {
       "id": "vk-concerts",
       "label": "VK Concerts",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 21
     },
     {
       "id": "wilde-westen",
@@ -1426,6 +1425,25 @@
       "sourceUrl": "https://magasin4.be/concerts/52877/2027-05-22/",
       "sources": [
         "magasin-4"
+      ]
+    },
+    {
+      "id": "2027-06-02-black-lab-the-amity-affliction",
+      "date": "2027-06-02",
+      "time": "20:00",
+      "artist": "The Amity Affliction",
+      "support": [],
+      "venue": "The Black Lab",
+      "city": "Wasquehal",
+      "country": "FR",
+      "genre": "Post-hardcore",
+      "family": "Core / Hardcore",
+      "price": "32,80 €",
+      "status": "onsale",
+      "ticketUrl": "https://theblacklab.fr/agenda/the-amity-affliction/",
+      "sourceUrl": "https://theblacklab.fr/agenda/the-amity-affliction/",
+      "sources": [
+        "black-lab"
       ]
     },
     {
