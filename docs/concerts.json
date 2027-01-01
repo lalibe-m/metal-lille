@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:26:38.457Z",
+  "updatedAt": "2027-01-01T12:56:07.014Z",
   "sources": [
     {
       "id": "concerts-metal",
@@ -59,8 +59,9 @@
     {
       "id": "vk-concerts",
       "label": "VK Concerts",
-      "ok": true,
-      "count": 21
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed"
     },
     {
       "id": "wilde-westen",
@@ -72,7 +73,7 @@
       "id": "kinky-star",
       "label": "Kinky Star",
       "ok": true,
-      "count": 28
+      "count": 27
     },
     {
       "id": "rockerill",
@@ -82,27 +83,6 @@
     }
   ],
   "events": [
-    {
-      "id": "2026-12-31-kinky-star-rewilding",
-      "date": "2026-12-31",
-      "time": "21:00",
-      "artist": "Rewilding",
-      "support": [
-        "Kinky All Stars All Night Long"
-      ],
-      "venue": "Kinky Star",
-      "city": "Gent",
-      "country": "BE",
-      "genre": "Rave / Hip Hop / Rock / Metal",
-      "family": "Heavy / Thrash",
-      "price": "Gratuit",
-      "status": "onsale",
-      "ticketUrl": "https://www.kinkystar.com/nl/events/2026-12-31-kinky-star-nye-rewilding-be-kinky-all-stars-all-night-long",
-      "sourceUrl": "https://www.kinkystar.com/nl/events/2026-12-31-kinky-star-nye-rewilding-be-kinky-all-stars-all-night-long",
-      "sources": [
-        "kinky-star"
-      ]
-    },
     {
       "id": "2027-01-08-kinky-star-beyond-our-sight",
       "date": "2027-01-08",
@@ -216,7 +196,7 @@
       "venue": "Kinky Star",
       "city": "Gent",
       "country": "BE",
-      "genre": "Blues / Classical / Downtempo / Ambient / Hardcore / Industrial / World / Gentse Feesten / JonGeduld / Plan.K / Rave / Comedy / Jazz / Reggae / Punk / Wave / Hip Hop / Electronic / Experimental / Rock / Metal / Folk / Pop / Psychedelic",
+      "genre": "Blues / Classical / Downtempo / Ambient / Hardcore / Industrial / Rave / World / Gentse Feesten / JonGeduld / Plan.K / Comedy / Jazz / Reggae / Punk / Wave / Hip Hop / Electronic / Experimental / Rock / Metal / Folk / Pop / Psychedelic",
       "family": "Core / Hardcore",
       "price": "Gratuit",
       "status": "onsale",
@@ -429,27 +409,6 @@
       "sourceUrl": "https://theblacklab.fr/agenda/the-black-dahlia-murder/",
       "sources": [
         "black-lab"
-      ]
-    },
-    {
-      "id": "2027-02-04-botanique-elder",
-      "date": "2027-02-04",
-      "time": null,
-      "artist": "Elder",
-      "support": [
-        "Temple Fang"
-      ],
-      "venue": "Botanique",
-      "city": "Bruxelles",
-      "country": "BE",
-      "genre": "Stoner metal",
-      "family": "Doom / Stoner",
-      "price": null,
-      "status": "onsale",
-      "ticketUrl": "https://botanique.be/fr/concert/elder-temple-fang-2027",
-      "sourceUrl": "https://botanique.be/fr/concert/elder-temple-fang-2027",
-      "sources": [
-        "botanique"
       ]
     },
     {
